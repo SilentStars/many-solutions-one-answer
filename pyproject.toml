@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "searchorder"
+version = "1.0.0"
+description = "Code and data for 'Many Solutions, One Answer: Search Order Shapes the Default Solutions of Language Models'"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Anonymous authors" }]
+dependencies = ["numpy>=2.0", "pyyaml>=6.0"]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.6"]
+gpu = ["vllm==0.19.1"]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools]
+packages = { find = { include = ["searchorder*"] } }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120

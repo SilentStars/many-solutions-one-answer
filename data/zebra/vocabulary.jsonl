@@ -1,0 +1,100 @@
+{"attribute": "Animal", "value": "bird", "phrase": "the person who owns a bird", "spellings": ["bird", "birds"]}
+{"attribute": "Animal", "value": "cat", "phrase": "the person who owns a cat", "spellings": ["cat", "cats"]}
+{"attribute": "Animal", "value": "fish", "phrase": "the person who owns a fish", "spellings": ["fish", "fishs"]}
+{"attribute": "Animal", "value": "horse", "phrase": "the person who owns a horse", "spellings": ["horse", "horses"]}
+{"attribute": "Birthday", "value": "april", "phrase": "the person whose birthday is in April", "spellings": ["apr", "april", "aprils"]}
+{"attribute": "Birthday", "value": "feb", "phrase": "the person whose birthday is in February", "spellings": ["feb", "february", "febs"]}
+{"attribute": "Birthday", "value": "jan", "phrase": "the person whose birthday is in January", "spellings": ["jan", "jans", "january"]}
+{"attribute": "Birthday", "value": "sept", "phrase": "the person whose birthday is in September", "spellings": ["sep", "sept", "september", "septs"]}
+{"attribute": "BookGenre", "value": "fantasy", "phrase": "the person who loves fantasy books", "spellings": ["fantasies", "fantasy", "fantasy books", "fantasys"]}
+{"attribute": "BookGenre", "value": "mystery", "phrase": "the person who loves mystery books", "spellings": ["mysteries", "mystery", "mystery books", "mysterys"]}
+{"attribute": "BookGenre", "value": "romance", "phrase": "the person who loves romance books", "spellings": ["romance", "romance books", "romances"]}
+{"attribute": "BookGenre", "value": "science fiction", "phrase": "the person who loves science fiction books", "spellings": ["science fiction", "science fiction books", "science fictions", "science-fiction", "science_fiction", "science\u2011fiction"]}
+{"attribute": "CarModel", "value": "ford f150", "phrase": "the person who owns a Ford F150", "spellings": ["ford f 150", "ford f150", "ford f150s", "fordf150"]}
+{"attribute": "CarModel", "value": "honda civic", "phrase": "the person who owns a Honda Civic", "spellings": ["honda civic", "honda civics"]}
+{"attribute": "CarModel", "value": "tesla model 3", "phrase": "the person who owns a Tesla Model 3", "spellings": ["tesla model 3", "tesla model 3s", "tesla model3", "teslamodel3"]}
+{"attribute": "CarModel", "value": "toyota camry", "phrase": "the person who owns a Toyota Camry", "spellings": ["toyota camries", "toyota camry", "toyota camrys", "toyotacamry"]}
+{"attribute": "Children", "value": "Bella", "phrase": "the person whose child is named Bella", "spellings": ["bella", "bellas"]}
+{"attribute": "Children", "value": "Fred", "phrase": "the person whose child is named Fred", "spellings": ["fred", "freds"]}
+{"attribute": "Children", "value": "Meredith", "phrase": "the person whose child is named Meredith", "spellings": ["meredith", "merediths"]}
+{"attribute": "Children", "value": "Samantha", "phrase": "the person whose child is named Samantha", "spellings": ["samantha", "samanthas"]}
+{"attribute": "Cigar", "value": "blue master", "phrase": "the person who smokes Blue Master", "spellings": ["blue master", "blue masters", "blue_master", "bluemaster", "bluemaster.", "bluemaster.**", "blue\u2011master"]}
+{"attribute": "Cigar", "value": "dunhill", "phrase": "the person who smokes Dunhill", "spellings": ["dunhill", "dunhills"]}
+{"attribute": "Cigar", "value": "pall mall", "phrase": "the person who smokes Pall Mall", "spellings": ["pall mall", "pall malls", "pall_mall", "pallmall", "pall\u2011mall"]}
+{"attribute": "Cigar", "value": "prince", "phrase": "the person who smokes Prince", "spellings": ["prince", "princes"]}
+{"attribute": "Color", "value": "green", "phrase": "the person whose favorite color is green", "spellings": ["green", "greens"]}
+{"attribute": "Color", "value": "red", "phrase": "the person whose favorite color is red", "spellings": ["red", "reds"]}
+{"attribute": "Color", "value": "white", "phrase": "the person whose favorite color is white", "spellings": ["white", "whites"]}
+{"attribute": "Color", "value": "yellow", "phrase": "the person whose favorite color is yellow", "spellings": ["yellow", "yellows"]}
+{"attribute": "Drink", "value": "coffee", "phrase": "the coffee drinker", "spellings": ["coffee", "coffee drinker", "coffees"]}
+{"attribute": "Drink", "value": "milk", "phrase": "the person who likes milk", "spellings": ["likes milk", "milk", "milks"]}
+{"attribute": "Drink", "value": "tea", "phrase": "the tea drinker", "spellings": ["tea", "tea drinker", "teas"]}
+{"attribute": "Drink", "value": "water", "phrase": "the person who only drinks water", "spellings": ["only drinks water", "water", "waters"]}
+{"attribute": "Education", "value": "associate", "phrase": "the person with an associate's degree", "spellings": ["associate", "associate's degree", "associates"]}
+{"attribute": "Education", "value": "bachelor", "phrase": "the person with a bachelor's degree", "spellings": ["bachelor", "bachelor's degree", "bachelors"]}
+{"attribute": "Education", "value": "high school", "phrase": "the person with a high school diploma", "spellings": ["high school", "high school diploma", "high schools", "highschool"]}
+{"attribute": "Education", "value": "master", "phrase": "the person with a master's degree", "spellings": ["master", "master's degree", "masters"]}
+{"attribute": "FavoriteSport", "value": "basketball", "phrase": "the person who loves basketball", "spellings": ["basketball", "basketballs"]}
+{"attribute": "FavoriteSport", "value": "soccer", "phrase": "the person who loves soccer", "spellings": ["soccer", "soccers"]}
+{"attribute": "FavoriteSport", "value": "swimming", "phrase": "the person who loves swimming", "spellings": ["swimm", "swimming", "swimmings", "swimms"]}
+{"attribute": "FavoriteSport", "value": "tennis", "phrase": "the person who loves tennis", "spellings": ["tenni", "tennis"]}
+{"attribute": "Flower", "value": "carnations", "phrase": "the person who loves a bouquet of carnations", "spellings": ["bouquet of carnations", "carnation", "carnations"]}
+{"attribute": "Flower", "value": "daffodils", "phrase": "the person who loves a bouquet of daffodils", "spellings": ["bouquet of daffodils", "daffodil", "daffodils"]}
+{"attribute": "Flower", "value": "lilies", "phrase": "the person who loves a bouquet of lilies", "spellings": ["bouquet of lilies", "lilie", "lilies"]}
+{"attribute": "Flower", "value": "roses", "phrase": "the person who loves a bouquet of roses", "spellings": ["bouquet of roses", "rose", "roses"]}
+{"attribute": "Food", "value": "grilled cheese", "phrase": "the person who is a grilled cheese lover", "spellings": ["grilled cheese", "grilled cheese lover", "grilled cheeses", "grilled_cheese", "grilledcheese", "grilled\u2011cheese"]}
+{"attribute": "Food", "value": "pizza", "phrase": "the person who is a pizza lover", "spellings": ["pizza", "pizza lover", "pizzas"]}
+{"attribute": "Food", "value": "spaghetti", "phrase": "the person who is a spaghetti lover", "spellings": ["spaghetti", "spaghetti lover", "spaghettis"]}
+{"attribute": "Food", "value": "stew", "phrase": "the person who is a stew lover", "spellings": ["stew", "stew lover", "stews"]}
+{"attribute": "HairColor", "value": "black", "phrase": "the person who has black hair", "spellings": ["black", "black hair", "blacks"]}
+{"attribute": "HairColor", "value": "blonde", "phrase": "the person who has blonde hair", "spellings": ["blond", "blonde", "blonde hair", "blondes"]}
+{"attribute": "HairColor", "value": "brown", "phrase": "the person who has brown hair", "spellings": ["brown", "brown hair", "browns"]}
+{"attribute": "HairColor", "value": "red", "phrase": "the person who has red hair", "spellings": ["red", "red hair", "reds"]}
+{"attribute": "Height", "value": "average", "phrase": "the person who has an average height", "spellings": ["average", "average height", "averages"]}
+{"attribute": "Height", "value": "short", "phrase": "the person who is short", "spellings": ["short", "shorts"]}
+{"attribute": "Height", "value": "tall", "phrase": "the person who is tall", "spellings": ["tall", "talls"]}
+{"attribute": "Height", "value": "very short", "phrase": "the person who is very short", "spellings": ["very short", "very shorts", "very_short", "veryshort", "very\u2011short"]}
+{"attribute": "Hobby", "value": "cooking", "phrase": "the person who enjoys cooking", "spellings": ["cook", "cooking", "cookings", "cooks"]}
+{"attribute": "Hobby", "value": "gardening", "phrase": "the person who enjoys gardening", "spellings": ["garden", "gardening", "gardenings", "gardens"]}
+{"attribute": "Hobby", "value": "painting", "phrase": "the person who enjoys painting", "spellings": ["paint", "painting", "paintings", "paints"]}
+{"attribute": "Hobby", "value": "photography", "phrase": "the person who enjoys photography", "spellings": ["photographies", "photography", "photographys"]}
+{"attribute": "HouseStyle", "value": "colonial", "phrase": "the person in a colonial-style home", "spellings": ["colonial", "colonials", "colonialstyle home"]}
+{"attribute": "HouseStyle", "value": "craftsman", "phrase": "the person in a craftsman-style home", "spellings": ["craftsman", "craftsmans", "craftsmanstyle home"]}
+{"attribute": "HouseStyle", "value": "ranch", "phrase": "the person in a ranch-style home", "spellings": ["ranch", "ranchs", "ranchstyle home"]}
+{"attribute": "HouseStyle", "value": "victorian", "phrase": "the person in a victorian-style home", "spellings": ["victorian", "victorians", "victorianstyle home"]}
+{"attribute": "Mother", "value": "Aniya", "phrase": "the person whose mother's name is Aniya", "spellings": ["aniya", "aniyas"]}
+{"attribute": "Mother", "value": "Holly", "phrase": "the person whose mother's name is Holly", "spellings": ["hollies", "holly", "hollys"]}
+{"attribute": "Mother", "value": "Janelle", "phrase": "the person whose mother's name is Janelle", "spellings": ["janelle", "janelles"]}
+{"attribute": "Mother", "value": "Kailyn", "phrase": "the person whose mother's name is Kailyn", "spellings": ["kailyn", "kailyns"]}
+{"attribute": "MusicGenre", "value": "classical", "phrase": "the person who loves classical music", "spellings": ["classical", "classical music", "classicals"]}
+{"attribute": "MusicGenre", "value": "jazz", "phrase": "the person who loves jazz music", "spellings": ["jazz", "jazz music", "jazzs"]}
+{"attribute": "MusicGenre", "value": "pop", "phrase": "the person who loves pop music", "spellings": ["pop", "pop music", "pops"]}
+{"attribute": "MusicGenre", "value": "rock", "phrase": "the person who loves rock music", "spellings": ["rock", "rock music", "rocks"]}
+{"attribute": "Name", "value": "Alice", "phrase": "Alice", "spellings": ["alice", "alices"]}
+{"attribute": "Name", "value": "Arnold", "phrase": "Arnold", "spellings": ["arnold", "arnolds"]}
+{"attribute": "Name", "value": "Eric", "phrase": "Eric", "spellings": ["eric", "erics"]}
+{"attribute": "Name", "value": "Peter", "phrase": "Peter", "spellings": ["peter", "peters"]}
+{"attribute": "Nationality", "value": "brit", "phrase": "the British person", "spellings": ["brit", "british", "brits"]}
+{"attribute": "Nationality", "value": "dane", "phrase": "the Danish person", "spellings": ["dane", "danes", "danish"]}
+{"attribute": "Nationality", "value": "norwegian", "phrase": "the Norwegian person", "spellings": ["norwegian", "norwegians"]}
+{"attribute": "Nationality", "value": "swede", "phrase": "the Swedish person", "spellings": ["swede", "swedes", "swedish"]}
+{"attribute": "Occupation", "value": "artist", "phrase": "the person who is an artist", "spellings": ["artist", "artists"]}
+{"attribute": "Occupation", "value": "doctor", "phrase": "the person who is a doctor", "spellings": ["doctor", "doctors"]}
+{"attribute": "Occupation", "value": "engineer", "phrase": "the person who is an engineer", "spellings": ["engineer", "engineers"]}
+{"attribute": "Occupation", "value": "teacher", "phrase": "the person who is a teacher", "spellings": ["teacher", "teachers"]}
+{"attribute": "Pet", "value": "bird", "phrase": "the person who owns a bird", "spellings": ["bird", "birds"]}
+{"attribute": "Pet", "value": "cat", "phrase": "the person who owns a cat", "spellings": ["cat", "cats"]}
+{"attribute": "Pet", "value": "dog", "phrase": "the person who owns a dog", "spellings": ["dog", "dogs"]}
+{"attribute": "Pet", "value": "fish", "phrase": "the person who owns a fish", "spellings": ["fish", "fishs"]}
+{"attribute": "PhoneModel", "value": "google pixel 6", "phrase": "the person who uses a Google Pixel 6", "spellings": ["google pixel 6", "google pixel 6s", "google pixel6", "google pixel\u20116", "googlepixel6", "google\u2011pixel\u202f6"]}
+{"attribute": "PhoneModel", "value": "iphone 13", "phrase": "the person who uses an iPhone 13", "spellings": ["apple iphone 13", "iphone 13", "iphone 13s", "iphone13", "iphone\u201113"]}
+{"attribute": "PhoneModel", "value": "oneplus 9", "phrase": "the person who uses an OnePlus 9", "spellings": ["oneplus 9", "oneplus 9s", "oneplus9", "oneplus\u20119"]}
+{"attribute": "PhoneModel", "value": "samsung galaxy s21", "phrase": "the person who uses a Samsung Galaxy S21", "spellings": ["samsung galaxy s 21", "samsung galaxy s21", "samsung galaxy s21s", "samsung galaxy\u2011s21", "samsunggalaxys21", "samsung\u2011galaxy\u2011s21"]}
+{"attribute": "Smoothie", "value": "cherry", "phrase": "the Cherry smoothie lover", "spellings": ["cherries", "cherry", "cherry smoothie", "cherrys"]}
+{"attribute": "Smoothie", "value": "desert", "phrase": "the Desert smoothie lover", "spellings": ["desert", "desert smoothie", "deserts"]}
+{"attribute": "Smoothie", "value": "dragonfruit", "phrase": "the Dragonfruit smoothie lover", "spellings": ["dragonfruit", "dragonfruit smoothie", "dragonfruits"]}
+{"attribute": "Smoothie", "value": "watermelon", "phrase": "the Watermelon smoothie lover", "spellings": ["watermelon", "watermelon smoothie", "watermelons"]}
+{"attribute": "Vacation", "value": "beach", "phrase": "the person who loves beach vacations", "spellings": ["beach", "beach vacations", "beachs"]}
+{"attribute": "Vacation", "value": "city", "phrase": "the person who prefers city breaks", "spellings": ["cities", "city", "city breaks", "citys"]}
+{"attribute": "Vacation", "value": "cruise", "phrase": "the person who likes going on cruises", "spellings": ["cruise", "cruises", "going on cruises"]}
+{"attribute": "Vacation", "value": "mountain", "phrase": "the person who enjoys mountain retreats", "spellings": ["mountain", "mountain retreats", "mountains"]}

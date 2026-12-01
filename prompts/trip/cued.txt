@@ -1,0 +1,26 @@
+You plan to visit 9 European cities for 22 days in total. You only take direct flights to commute between cities. You plan to stay in Amsterdam for 5 days. You are going to attend a wedding in Amsterdam between day 5 and day 9. You plan to stay in Dubrovnik for 3 days. You want to spend 2 days in Milan. From day 1 to day 2, there is a annual show you want to attend in Milan. You would like to visit Tallinn for 3 days. You would like to visit Venice for 2 days. You would like to meet your friends at Venice between day 4 and day 5 to tour together. You want to spend 3 days in Istanbul. You would like to visit Bucharest for 4 days. You want to spend 3 days in Edinburgh. You want to spend 5 days in Helsinki. 
+
+Here are the cities that have direct flights:
+Edinburgh and Milan, Amsterdam and Edinburgh, Helsinki and Edinburgh, from Istanbul to Tallinn, Venice and Helsinki, Amsterdam and Milan, Venice and Istanbul, Venice and Edinburgh, Helsinki and Tallinn, Bucharest and Amsterdam, Dubrovnik and Amsterdam, Amsterdam and Helsinki, Istanbul and Helsinki, Amsterdam and Istanbul, Amsterdam and Venice, Dubrovnik and Helsinki, Edinburgh and Istanbul, Milan and Helsinki, from Dubrovnik to Istanbul, Amsterdam and Tallinn, Istanbul and Milan, Bucharest and Istanbul.
+
+Several itineraries may satisfy all constraints; give one.
+
+Rules:
+- The trip starts on day 1 and ends on day 22.
+- Visit each city exactly once, in one continuous stay of the stated number of days.
+- On a travel day you fly from one city to the next. That day is the last day of one stay and the first day of the next, and it counts toward both. The stated stays therefore add up to 22 days plus the number of flights.
+- Use only the direct flights listed. A pair written "X and Y" means you can fly from X to Y or from Y to X. A pair written "from X to Y" means you can fly only from X to Y.
+- An event in a city on days a to b (whether written "between day a and day b", "during day a and day b" or "from day a to day b") means you are in that city on every day from day a to day b.
+
+For this request, be in Bucharest on day 9.
+
+Find a trip plan of visiting the cities for 22 days by taking direct flights to commute between them.
+
+You may explain your reasoning before answering. Finish with one clearly marked final itinerary in this form, with one line per stay and one line per flight, in travel order:
+FINAL:
+Day 1-<day>: Visit <city>
+Day <day>: Fly from <city> to <city>
+Day <day>-<day>: Visit <city>
+(and so on, until the last stay ends on day 22)
+Give the complete itinerary. Do not give alternative itineraries.
+

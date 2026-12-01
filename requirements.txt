@@ -1,0 +1,6 @@
+# Versions with which the published numbers were recomputed (Python 3.12).
+numpy==2.2.6
+pyyaml==6.0.3
+pytest==8.4.2
+# Only for the figures. The tables and all numbers work without it.
+matplotlib==3.10.8

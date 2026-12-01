@@ -1,0 +1,17 @@
+{
+  "order": "problems as in the problem file, then cued solutions, then draws; each prompt in UTF-8 and followed by a zero byte",
+  "conditions": {
+    "unmodified": {
+      "prompts": 1536,
+      "sha256": "6514f75f905896b4bac77093e020a3dcd808d26f088d23ca1ef1227a7cc45ddf"
+    },
+    "randomised": {
+      "prompts": 1536,
+      "sha256": "7f3dcdfd959f0253a296ae12dd5a5dcfd5f1d21615fe8d6ff1ad6e2ad6bd9686"
+    },
+    "cued": {
+      "prompts": 1320,
+      "sha256": "976ddfa3033781dd5e803f4b18b72502f0cd0723dc4fefa5e8a4cfbfee34f430"
+    }
+  }
+}

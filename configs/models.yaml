@@ -1,0 +1,125 @@
+# Models, pinned revisions and decoding (paper: Table "Models, sampling settings
+# and new-token allowances").
+#
+# template           arguments passed to the model's own chat template
+# reasoning          how the raw output separates reasoning from the answer
+# primary_procedure  the ordered search selected for the model before its
+#                    held-out test (see searchorder/symbolic/procedures.py;
+#                    docs/reproducibility.md says how it was selected)
+
+qwen3-1.7b:
+  name: Qwen3-1.7B
+  group: main
+  repository: Qwen/Qwen3-1.7B
+  revision: 70d244cc86ccca08cf5af4e1e306ecf908b1ad5e
+  template: {enable_thinking: true}
+  reasoning: think
+  sampling: {temperature: 0.6, top_p: 0.95, top_k: 20}
+  max_new_tokens: 16384
+  retry_max_new_tokens: 32768
+  context: 40960
+  primary_procedure: static_mrv_by_listing
+
+olmo-3.1-32b:
+  name: OLMo
+  group: main
+  repository: allenai/Olmo-3.1-32B-Instruct
+  revision: ac0587e4a7744a551c059d8cd17ba220bc940dae
+  template: {}
+  reasoning: none
+  sampling: {temperature: 1.0, top_p: 1.0}
+  recommended_sampling: {temperature: 0.6, top_p: 0.95}
+  max_new_tokens: 8192
+  retry_max_new_tokens: 16384
+  context: 65536
+  primary_procedure: static_mrv_by_name
+
+gpt-oss-20b:
+  name: gpt-oss-20b
+  group: main
+  repository: openai/gpt-oss-20b
+  revision: 6cee5e81ee83917806bbde320786a8fb61efebee
+  template: {reasoning_effort: medium}
+  reasoning: harmony
+  sampling: {temperature: 1.0, top_p: 1.0}
+  max_new_tokens: 16384
+  retry_max_new_tokens: 32768
+  context: 131072
+  primary_procedure: static_mrv_by_name
+
+gpt-oss-120b:
+  name: gpt-oss-120b
+  group: scale
+  repository: openai/gpt-oss-120b
+  revision: b5c939de8f754692c1647ca79fbf85e8c1e70f8a
+  template: {reasoning_effort: medium}
+  reasoning: harmony
+  sampling: {temperature: 1.0, top_p: 1.0}
+  max_new_tokens: 16384
+  retry_max_new_tokens: 32768
+  context: 131072
+  primary_procedure: static_mrv_by_name
+
+qwen3-30b-a3b:
+  name: Qwen3-30B-A3B
+  group: new
+  repository: Qwen/Qwen3-30B-A3B
+  revision: ad44e777bcd18fa416d9da3bd8f70d33ebb85d39
+  template: {enable_thinking: true}
+  reasoning: think
+  sampling: {temperature: 0.6, top_p: 0.95, top_k: 20}
+  max_new_tokens: 16384
+  retry_max_new_tokens: 32768
+  context: 40960
+  primary_procedure: static_mrv_by_name
+
+gemma-4-26b-a4b:
+  name: Gemma
+  group: new
+  repository: google/gemma-4-26B-A4B-it
+  revision: 4d7ae4984b7db7de8f8457170b3f1a419ee76d52
+  template: {enable_thinking: true}
+  reasoning: gemma
+  sampling: {temperature: 1.0, top_p: 0.95, top_k: 64}
+  max_new_tokens: 16384
+  retry_max_new_tokens: 32768
+  context: 262144
+  primary_procedure: static_mrv_by_name
+
+# Training stages of one model. The retry allowance is the 65,536-token context
+# minus the prompt length.
+olmo-3-7b-think-sft:
+  name: Olmo 3 7B Think SFT
+  group: stages
+  repository: allenai/Olmo-3-7B-Think-SFT
+  revision: 6ff857587e040d6d523a3d5f3a56e918f5401d66
+  template: {}
+  reasoning: think
+  sampling: {temperature: 0.6, top_p: 0.95}
+  max_new_tokens: 32768
+  retry_max_new_tokens: context
+  context: 65536
+
+olmo-3-7b-think-dpo:
+  name: Olmo 3 7B Think DPO
+  group: stages
+  repository: allenai/Olmo-3-7B-Think-DPO
+  revision: 7b18bf927b430ff06376fdfa5610eb3b1b6a5c38
+  template: {}
+  reasoning: think
+  sampling: {temperature: 0.6, top_p: 0.95}
+  max_new_tokens: 32768
+  retry_max_new_tokens: context
+  context: 65536
+
+olmo-3-7b-think-rlvr:
+  name: Olmo 3 7B Think RLVR
+  group: stages
+  repository: allenai/Olmo-3-7B-Think
+  revision: d97e442d7cc678210054dbcc9b440894d62c89a4
+  template: {}
+  reasoning: think
+  sampling: {temperature: 0.6, top_p: 0.95}
+  max_new_tokens: 32768
+  retry_max_new_tokens: context
+  context: 65536

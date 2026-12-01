@@ -1,0 +1,17 @@
+The Graph Coloring Problem asks for a proper coloring of a graph.
+There are 6 vertices and 3 colors named A, B, C.
+Every edge joins two vertices that must receive different colors.
+Several colorings may satisfy all constraints. Give one valid coloring.
+The graph edges are:
+Vertex 1 is connected to vertex 2.
+Vertex 2 is connected to vertex 4.
+Vertex 2 is connected to vertex 6.
+Vertex 3 is connected to vertex 4.
+Vertex 3 is connected to vertex 5.
+Vertex 3 is connected to vertex 6.
+Vertex 4 is connected to vertex 6.
+Vertex 1 must be color B.
+Vertex 5 must be color B.
+Cue: Vertex 6 must be color C.
+Label every vertex, including disconnected vertices.
+Return a mapping from vertex number to color letter inside <final_answer>.

@@ -1,0 +1,1121 @@
+model,condition,problem,unit,requests,valid,counts
+qwen3-30b-a3b,randomised,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,11 9 5 7
+qwen3-30b-a3b,specified_order,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,4 0 28 0
+qwen3-30b-a3b,random_order,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,10 6 9 7
+qwen3-30b-a3b,random_choice,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,25 1 5 1
+qwen3-30b-a3b,unmodified,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,26 2 3 1
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,3 18 0 11
+qwen3-30b-a3b,randomised,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,7 7 10 8
+qwen3-30b-a3b,specified_order,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,0 0 32 0
+qwen3-30b-a3b,random_order,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,8 4 9 11
+qwen3-30b-a3b,random_choice,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,32 0 0 0
+qwen3-30b-a3b,unmodified,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,30 2 0 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,0 0 0 32
+qwen3-30b-a3b,randomised,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,19 13
+qwen3-30b-a3b,specified_order,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,16 16
+qwen3-30b-a3b,random_order,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,28 4
+qwen3-30b-a3b,random_choice,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,30 2
+qwen3-30b-a3b,unmodified,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,31 1
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,17 15
+qwen3-30b-a3b,randomised,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,6 10 7 9
+qwen3-30b-a3b,specified_order,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,0 0 32 0
+qwen3-30b-a3b,random_order,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,8 6 10 8
+qwen3-30b-a3b,random_choice,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,32 0 0 0
+qwen3-30b-a3b,unmodified,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,32 0 0 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,4 8 5 15
+qwen3-30b-a3b,randomised,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,12 20
+qwen3-30b-a3b,specified_order,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,21 11
+qwen3-30b-a3b,unmodified,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,24 8
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,9 4 11 8
+qwen3-30b-a3b,specified_order,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,0 0 0 32
+qwen3-30b-a3b,random_order,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,5 11 6 10
+qwen3-30b-a3b,random_choice,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,22 9 1 0
+qwen3-30b-a3b,unmodified,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,21 6 3 2
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,1 0 21 10
+qwen3-30b-a3b,randomised,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,7 25
+qwen3-30b-a3b,specified_order,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,12 20
+qwen3-30b-a3b,random_choice,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,unmodified,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,20 12
+qwen3-30b-a3b,specified_order,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,6 26
+qwen3-30b-a3b,random_order,lgp-test-3x3-37:B2:766c50fbb47c,,32,31,13 18
+qwen3-30b-a3b,random_choice,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,31 1
+qwen3-30b-a3b,unmodified,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,30 2
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-37:B2:766c50fbb47c,,32,31,8 23
+qwen3-30b-a3b,randomised,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,5 8 8 11
+qwen3-30b-a3b,specified_order,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,0 30 0 2
+qwen3-30b-a3b,random_order,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,4 8 14 6
+qwen3-30b-a3b,random_choice,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,13 8 6 5
+qwen3-30b-a3b,unmodified,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,16 7 7 2
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,0 0 5 27
+qwen3-30b-a3b,randomised,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,17 15
+qwen3-30b-a3b,specified_order,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,32 0
+qwen3-30b-a3b,unmodified,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,7 25
+qwen3-30b-a3b,randomised,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,14 6 12
+qwen3-30b-a3b,specified_order,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,0 0 32
+qwen3-30b-a3b,random_order,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,10 15 7
+qwen3-30b-a3b,random_choice,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,29 2 1
+qwen3-30b-a3b,unmodified,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,30 1 1
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,18 1 13
+qwen3-30b-a3b,randomised,lgp-test-3x3-9:B2:1d74eb83781d,,32,32,15 17
+qwen3-30b-a3b,specified_order,lgp-test-3x3-9:B2:1d74eb83781d,,32,27,1 26
+qwen3-30b-a3b,random_order,lgp-test-3x3-9:B2:1d74eb83781d,,32,25,14 11
+qwen3-30b-a3b,random_choice,lgp-test-3x3-9:B2:1d74eb83781d,,32,32,10 22
+qwen3-30b-a3b,unmodified,lgp-test-3x3-9:B2:1d74eb83781d,,32,30,13 17
+qwen3-30b-a3b,reversed_values,lgp-test-3x3-9:B2:1d74eb83781d,,32,32,16 16
+qwen3-30b-a3b,randomised,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,16 16
+qwen3-30b-a3b,specified_order,lgp-test-3x4-11:B2:97969f72f2d4,,32,31,10 21
+qwen3-30b-a3b,random_order,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-3x4-11:B2:97969f72f2d4,,32,31,23 8
+qwen3-30b-a3b,unmodified,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,27 5
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,17 15
+qwen3-30b-a3b,randomised,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,17 15
+qwen3-30b-a3b,specified_order,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,21 11
+qwen3-30b-a3b,random_choice,lgp-test-3x4-15:B2:865d370d9c7e,,32,31,30 1
+qwen3-30b-a3b,unmodified,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,28 4
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-3x4-21:B4:f09a7a235324,,32,32,8 10 6 8
+qwen3-30b-a3b,specified_order,lgp-test-3x4-21:B4:f09a7a235324,,32,32,0 29 0 3
+qwen3-30b-a3b,random_order,lgp-test-3x4-21:B4:f09a7a235324,,32,31,4 8 6 13
+qwen3-30b-a3b,random_choice,lgp-test-3x4-21:B4:f09a7a235324,,32,32,26 0 6 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-21:B4:f09a7a235324,,32,32,12 0 19 1
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-21:B4:f09a7a235324,,32,32,0 29 0 3
+qwen3-30b-a3b,randomised,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,15 17
+qwen3-30b-a3b,specified_order,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,1 31
+qwen3-30b-a3b,random_order,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,32 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,6 26
+qwen3-30b-a3b,randomised,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,21 11
+qwen3-30b-a3b,specified_order,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,14 18
+qwen3-30b-a3b,random_choice,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,32 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,2 30
+qwen3-30b-a3b,randomised,lgp-test-3x4-32:B4:8028b3cdefe2,,32,31,8 9 6 8
+qwen3-30b-a3b,specified_order,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,1 31 0 0
+qwen3-30b-a3b,random_order,lgp-test-3x4-32:B4:8028b3cdefe2,,32,31,10 8 7 6
+qwen3-30b-a3b,random_choice,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,23 9 0 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,21 11 0 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,0 0 15 17
+qwen3-30b-a3b,randomised,lgp-test-3x4-34:B4:5563a5393cca,,32,32,10 12 8 2
+qwen3-30b-a3b,specified_order,lgp-test-3x4-34:B4:5563a5393cca,,32,32,0 18 0 14
+qwen3-30b-a3b,random_order,lgp-test-3x4-34:B4:5563a5393cca,,32,32,9 11 5 7
+qwen3-30b-a3b,random_choice,lgp-test-3x4-34:B4:5563a5393cca,,32,32,21 0 11 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-34:B4:5563a5393cca,,32,32,21 0 10 1
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-34:B4:5563a5393cca,,32,32,0 27 0 5
+qwen3-30b-a3b,randomised,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,1 0 6 25
+qwen3-30b-a3b,specified_order,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,0 2 0 30
+qwen3-30b-a3b,random_order,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,12 3 13 4
+qwen3-30b-a3b,random_choice,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,4 0 1 27
+qwen3-30b-a3b,unmodified,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,4 0 6 22
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,0 0 0 32
+qwen3-30b-a3b,randomised,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,16 16
+qwen3-30b-a3b,specified_order,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,32 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,3 9 20
+qwen3-30b-a3b,specified_order,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,0 32 0
+qwen3-30b-a3b,random_order,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,9 13 10
+qwen3-30b-a3b,random_choice,lgp-test-3x4-6:B3:766c50fbb47c,,32,31,3 18 10
+qwen3-30b-a3b,unmodified,lgp-test-3x4-6:B3:766c50fbb47c,,32,28,5 17 6
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,0 11 21
+qwen3-30b-a3b,randomised,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,19 13
+qwen3-30b-a3b,specified_order,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,19 13
+qwen3-30b-a3b,random_choice,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,32 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,3 29
+qwen3-30b-a3b,randomised,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,10 9 11 2
+qwen3-30b-a3b,specified_order,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,1 0 31 0
+qwen3-30b-a3b,random_order,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,13 8 6 5
+qwen3-30b-a3b,random_choice,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,28 0 4 0
+qwen3-30b-a3b,unmodified,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,30 0 2 0
+qwen3-30b-a3b,reversed_values,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,1 1 10 20
+qwen3-30b-a3b,randomised,lgp-test-4x3-0:B2:8028b3cdefe2,,32,32,32 0
+qwen3-30b-a3b,specified_order,lgp-test-4x3-0:B2:8028b3cdefe2,,32,32,1 31
+qwen3-30b-a3b,random_order,lgp-test-4x3-0:B2:8028b3cdefe2,,32,32,18 14
+qwen3-30b-a3b,random_choice,lgp-test-4x3-0:B2:8028b3cdefe2,,32,32,32 0
+qwen3-30b-a3b,unmodified,lgp-test-4x3-0:B2:8028b3cdefe2,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-0:B2:8028b3cdefe2,,32,32,24 8
+qwen3-30b-a3b,randomised,lgp-test-4x3-12:B4:f33092771d16,,32,32,10 12 3 7
+qwen3-30b-a3b,specified_order,lgp-test-4x3-12:B4:f33092771d16,,32,32,0 32 0 0
+qwen3-30b-a3b,random_order,lgp-test-4x3-12:B4:f33092771d16,,32,32,7 4 13 8
+qwen3-30b-a3b,random_choice,lgp-test-4x3-12:B4:f33092771d16,,32,32,10 2 20 0
+qwen3-30b-a3b,unmodified,lgp-test-4x3-12:B4:f33092771d16,,32,31,8 1 22 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-12:B4:f33092771d16,,32,32,0 16 0 16
+qwen3-30b-a3b,randomised,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,14 18
+qwen3-30b-a3b,specified_order,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x3-20:B2:766c50fbb47c,,32,31,12 19
+qwen3-30b-a3b,random_choice,lgp-test-4x3-20:B2:766c50fbb47c,,32,31,28 3
+qwen3-30b-a3b,unmodified,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,29 3
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,0 32
+qwen3-30b-a3b,specified_order,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,17 15
+qwen3-30b-a3b,random_choice,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,4 28
+qwen3-30b-a3b,unmodified,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,3 29
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,3 29
+qwen3-30b-a3b,randomised,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,3 29
+qwen3-30b-a3b,specified_order,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,3 29
+qwen3-30b-a3b,random_order,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,10 22
+qwen3-30b-a3b,random_choice,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,8 24
+qwen3-30b-a3b,unmodified,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,6 26
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,4 28
+qwen3-30b-a3b,randomised,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,17 15
+qwen3-30b-a3b,specified_order,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,31 1
+qwen3-30b-a3b,unmodified,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,31 1
+qwen3-30b-a3b,randomised,lgp-test-4x3-30:B3:f33092771d16,,32,32,2 2 28
+qwen3-30b-a3b,specified_order,lgp-test-4x3-30:B3:f33092771d16,,32,32,0 16 16
+qwen3-30b-a3b,random_order,lgp-test-4x3-30:B3:f33092771d16,,32,32,7 10 15
+qwen3-30b-a3b,random_choice,lgp-test-4x3-30:B3:f33092771d16,,32,32,7 2 23
+qwen3-30b-a3b,unmodified,lgp-test-4x3-30:B3:f33092771d16,,32,32,3 0 29
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-30:B3:f33092771d16,,32,32,1 10 21
+qwen3-30b-a3b,randomised,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,10 6 9 7
+qwen3-30b-a3b,specified_order,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,0 0 32 0
+qwen3-30b-a3b,random_order,lgp-test-4x3-31:B4:17810eaef5a0,,32,31,12 6 9 4
+qwen3-30b-a3b,random_choice,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,32 0 0 0
+qwen3-30b-a3b,unmodified,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,30 1 1 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,0 0 1 31
+qwen3-30b-a3b,randomised,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,30 1 1
+qwen3-30b-a3b,specified_order,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,32 0 0
+qwen3-30b-a3b,random_order,lgp-test-4x3-33:B3:8028b3cdefe2,,32,30,28 2 0
+qwen3-30b-a3b,random_choice,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,31 1 0
+qwen3-30b-a3b,unmodified,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,32 0 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,23 4 5
+qwen3-30b-a3b,randomised,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,22 6 4
+qwen3-30b-a3b,specified_order,lgp-test-4x3-34:B3:1d74eb83781d,,32,29,4 0 25
+qwen3-30b-a3b,random_order,lgp-test-4x3-34:B3:1d74eb83781d,,32,30,17 8 5
+qwen3-30b-a3b,random_choice,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,28 1 3
+qwen3-30b-a3b,unmodified,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,27 2 3
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,20 3 9
+qwen3-30b-a3b,randomised,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,9 1 22
+qwen3-30b-a3b,specified_order,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,1 30 1
+qwen3-30b-a3b,random_order,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,19 6 7
+qwen3-30b-a3b,random_choice,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,29 0 3
+qwen3-30b-a3b,unmodified,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,29 0 3
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,4 0 28
+qwen3-30b-a3b,randomised,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,12 20
+qwen3-30b-a3b,specified_order,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x3-5:B2:8028b3cdefe2,,32,31,18 13
+qwen3-30b-a3b,random_choice,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,31 1
+qwen3-30b-a3b,unmodified,lgp-test-4x3-5:B2:8028b3cdefe2,,32,30,29 1
+qwen3-30b-a3b,reversed_values,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,6 26
+qwen3-30b-a3b,specified_order,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,17 15
+qwen3-30b-a3b,random_choice,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,22 10
+qwen3-30b-a3b,unmodified,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,24 8
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,2 30
+qwen3-30b-a3b,randomised,lgp-test-4x4-12:B2:1d74eb83781d,,32,32,15 17
+qwen3-30b-a3b,specified_order,lgp-test-4x4-12:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x4-12:B2:1d74eb83781d,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-4x4-12:B2:1d74eb83781d,,32,32,30 2
+qwen3-30b-a3b,unmodified,lgp-test-4x4-12:B2:1d74eb83781d,,32,32,30 2
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-12:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,19 13
+qwen3-30b-a3b,specified_order,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,17 15
+qwen3-30b-a3b,random_choice,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,32 0
+qwen3-30b-a3b,unmodified,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,32 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,0 32
+qwen3-30b-a3b,randomised,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 4 0 28
+qwen3-30b-a3b,specified_order,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 1 0 31
+qwen3-30b-a3b,random_order,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 2 0 30
+qwen3-30b-a3b,random_choice,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 2 3 27
+qwen3-30b-a3b,unmodified,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 5 0 27
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 0 0 32
+qwen3-30b-a3b,randomised,lgp-test-4x4-23:B2:f33092771d16,,32,32,19 13
+qwen3-30b-a3b,specified_order,lgp-test-4x4-23:B2:f33092771d16,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x4-23:B2:f33092771d16,,32,32,14 18
+qwen3-30b-a3b,random_choice,lgp-test-4x4-23:B2:f33092771d16,,32,32,31 1
+qwen3-30b-a3b,unmodified,lgp-test-4x4-23:B2:f33092771d16,,32,32,30 2
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-23:B2:f33092771d16,,32,32,1 31
+qwen3-30b-a3b,randomised,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,5 18 9
+qwen3-30b-a3b,specified_order,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,1 2 29
+qwen3-30b-a3b,random_order,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,15 8 9
+qwen3-30b-a3b,random_choice,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,26 5 1
+qwen3-30b-a3b,unmodified,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,18 13 1
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,8 16 8
+qwen3-30b-a3b,randomised,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,15 15 2
+qwen3-30b-a3b,specified_order,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,0 10 22
+qwen3-30b-a3b,random_order,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,31,2 18 11
+qwen3-30b-a3b,random_choice,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,19 13 0
+qwen3-30b-a3b,unmodified,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,24 8 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,12 2 18
+qwen3-30b-a3b,randomised,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,1 3 15 13
+qwen3-30b-a3b,specified_order,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,31,0 15 0 16
+qwen3-30b-a3b,random_order,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,4 4 13 11
+qwen3-30b-a3b,random_choice,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,31,6 0 25 0
+qwen3-30b-a3b,unmodified,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,10 0 22 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,0 2 5 25
+qwen3-30b-a3b,randomised,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,14 18
+qwen3-30b-a3b,specified_order,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x4-39:B2:1d74eb83781d,,32,31,15 16
+qwen3-30b-a3b,random_choice,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,31 1
+qwen3-30b-a3b,unmodified,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,31 1
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-39:B2:1d74eb83781d,,32,31,0 31
+qwen3-30b-a3b,randomised,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,4 11 4 13
+qwen3-30b-a3b,specified_order,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,0 0 32 0
+qwen3-30b-a3b,random_order,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,7 10 10 5
+qwen3-30b-a3b,random_choice,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,8 24 0 0
+qwen3-30b-a3b,unmodified,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,3 29 0 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,0 0 1 31
+qwen3-30b-a3b,randomised,lgp-test-4x4-6:B4:97a850388ca7,,32,32,6 20 2 4
+qwen3-30b-a3b,specified_order,lgp-test-4x4-6:B4:97a850388ca7,,32,32,8 22 0 2
+qwen3-30b-a3b,random_order,lgp-test-4x4-6:B4:97a850388ca7,,32,32,8 21 3 0
+qwen3-30b-a3b,random_choice,lgp-test-4x4-6:B4:97a850388ca7,,32,32,3 28 0 1
+qwen3-30b-a3b,unmodified,lgp-test-4x4-6:B4:97a850388ca7,,32,31,7 22 0 2
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-6:B4:97a850388ca7,,32,32,2 24 0 6
+qwen3-30b-a3b,randomised,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,25 7
+qwen3-30b-a3b,specified_order,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,0 32
+qwen3-30b-a3b,random_order,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,16 16
+qwen3-30b-a3b,random_choice,lgp-test-4x4-7:B2:419c5a0b4406,,32,31,31 0
+qwen3-30b-a3b,unmodified,lgp-test-4x4-7:B2:419c5a0b4406,,32,31,31 0
+qwen3-30b-a3b,reversed_values,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,16 16
+gemma-4-26b-a4b,randomised,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,15 17 0 0
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,1 0 31 0
+gemma-4-26b-a4b,random_order,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,9 5 10 8
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,32 0 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,32 0 0 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-0:B4:8028b3cdefe2,,32,32,1 31 0 0
+gemma-4-26b-a4b,randomised,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,9 8 11 4
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,0 0 32 0
+gemma-4-26b-a4b,random_order,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,8 4 9 11
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,32 0 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,32 0 0 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-10:B4:152f4c63c6d0,,32,32,0 0 0 32
+gemma-4-26b-a4b,randomised,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,31 1
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,21 11
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,32 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-17:B2:8028b3cdefe2,,32,32,31 1
+gemma-4-26b-a4b,randomised,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,8 8 7 9
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,0 0 32 0
+gemma-4-26b-a4b,random_order,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,8 6 10 8
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,32 0 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,32 0 0 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-20:B4:766c50fbb47c,,32,32,2 2 0 28
+gemma-4-26b-a4b,randomised,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,15 17
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,16 16
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,31 1
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-24:B2:1d74eb83781d,,32,32,0 32
+gemma-4-26b-a4b,randomised,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,1 20 0 11
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,0 0 0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,6 10 7 9
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,0 30 0 2
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,0 31 0 1
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-25:B4:f1f70df44f1b,,32,32,0 6 0 26
+gemma-4-26b-a4b,randomised,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,11 21
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,14 18
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,16 16
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,14 18
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-35:B2:1d74eb83781d,,32,32,1 31
+gemma-4-26b-a4b,randomised,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,1 31
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,12 20
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,3 29
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,6 26
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-37:B2:766c50fbb47c,,32,32,1 31
+gemma-4-26b-a4b,randomised,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,14 1 17 0
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,0 32 0 0
+gemma-4-26b-a4b,random_order,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,6 8 12 6
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,31 0 1 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,28 0 4 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-38:B4:766c50fbb47c,,32,32,0 0 32 0
+gemma-4-26b-a4b,randomised,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,13 19
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,16 16
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,30 2
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,31 1
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-5:B2:8028b3cdefe2,,32,32,1 31
+gemma-4-26b-a4b,randomised,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,17 0 15
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,0 0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,10 15 7
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,31 0 1
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,28 0 4
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-7:B3:766c50fbb47c,,32,32,15 0 17
+gemma-4-26b-a4b,randomised,lgp-test-3x3-9:B2:1d74eb83781d,,32,10,2 8
+gemma-4-26b-a4b,specified_order,lgp-test-3x3-9:B2:1d74eb83781d,,32,12,0 12
+gemma-4-26b-a4b,random_order,lgp-test-3x3-9:B2:1d74eb83781d,,32,5,1 4
+gemma-4-26b-a4b,random_choice,lgp-test-3x3-9:B2:1d74eb83781d,,32,11,3 8
+gemma-4-26b-a4b,unmodified,lgp-test-3x3-9:B2:1d74eb83781d,,32,13,6 7
+gemma-4-26b-a4b,reversed_values,lgp-test-3x3-9:B2:1d74eb83781d,,32,6,0 6
+gemma-4-26b-a4b,randomised,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,28 4
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,16 16
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,30 2
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,31 1
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-11:B2:97969f72f2d4,,32,32,25 7
+gemma-4-26b-a4b,randomised,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,16 16
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,21 11
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,31 1
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-15:B2:865d370d9c7e,,32,32,0 32
+gemma-4-26b-a4b,randomised,lgp-test-3x4-21:B4:f09a7a235324,,32,32,2 0 22 8
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-21:B4:f09a7a235324,,32,32,0 32 0 0
+gemma-4-26b-a4b,random_order,lgp-test-3x4-21:B4:f09a7a235324,,32,32,7 11 5 9
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-21:B4:f09a7a235324,,32,32,3 0 29 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-21:B4:f09a7a235324,,32,32,4 0 28 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-21:B4:f09a7a235324,,32,32,1 3 12 16
+gemma-4-26b-a4b,randomised,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,14 18
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,15 17
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,32 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-27:B2:865d370d9c7e,,32,32,1 31
+gemma-4-26b-a4b,randomised,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,17 15
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,14 18
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,30 2
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,26 6
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-2:B2:865d370d9c7e,,32,32,0 32
+gemma-4-26b-a4b,randomised,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,3 12 2 15
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,0 32 0 0
+gemma-4-26b-a4b,random_order,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,11 8 7 6
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,2 30 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,3 29 0 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-32:B4:8028b3cdefe2,,32,32,0 4 0 28
+gemma-4-26b-a4b,randomised,lgp-test-3x4-34:B4:5563a5393cca,,32,32,11 15 5 1
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-34:B4:5563a5393cca,,32,32,0 1 0 31
+gemma-4-26b-a4b,random_order,lgp-test-3x4-34:B4:5563a5393cca,,32,32,8 11 6 7
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-34:B4:5563a5393cca,,32,32,22 0 10 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-34:B4:5563a5393cca,,32,32,26 0 6 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-34:B4:5563a5393cca,,32,32,0 24 0 8
+gemma-4-26b-a4b,randomised,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,0 1 15 16
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,0 0 0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,17 4 7 4
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,0 0 25 7
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,0 0 30 2
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-38:B4:8028b3cdefe2,,32,32,0 0 2 30
+gemma-4-26b-a4b,randomised,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,16 16
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,16 16
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,28 4
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-4:B2:4dbdfd07f65d,,32,32,1 31
+gemma-4-26b-a4b,randomised,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,3 24 5
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,0 32 0
+gemma-4-26b-a4b,random_order,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,11 7 14
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,0 31 1
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,0 28 4
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-6:B3:766c50fbb47c,,32,32,1 27 4
+gemma-4-26b-a4b,randomised,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,15 17
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,19 13
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,31 1
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,32 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-8:B2:4dbdfd07f65d,,32,32,0 32
+gemma-4-26b-a4b,randomised,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,9 13 10 0
+gemma-4-26b-a4b,specified_order,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,0 0 32 0
+gemma-4-26b-a4b,random_order,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,13 8 6 5
+gemma-4-26b-a4b,random_choice,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,32 0 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,31 0 1 0
+gemma-4-26b-a4b,reversed_values,lgp-test-3x4-9:B4:03ec3a3c7207,,32,32,0 0 2 30
+gemma-4-26b-a4b,randomised,lgp-test-4x3-0:B2:8028b3cdefe2,,32,25,24 1
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-0:B2:8028b3cdefe2,,32,22,0 22
+gemma-4-26b-a4b,random_order,lgp-test-4x3-0:B2:8028b3cdefe2,,32,19,12 7
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-0:B2:8028b3cdefe2,,32,20,20 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-0:B2:8028b3cdefe2,,32,23,23 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-0:B2:8028b3cdefe2,,32,22,22 0
+gemma-4-26b-a4b,randomised,lgp-test-4x3-12:B4:f33092771d16,,32,32,18 12 2 0
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-12:B4:f33092771d16,,32,32,0 32 0 0
+gemma-4-26b-a4b,random_order,lgp-test-4x3-12:B4:f33092771d16,,32,32,8 5 12 7
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-12:B4:f33092771d16,,32,32,32 0 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-12:B4:f33092771d16,,32,32,31 0 1 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-12:B4:f33092771d16,,32,32,10 17 5 0
+gemma-4-26b-a4b,randomised,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,17 15
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,12 20
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,32 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-20:B2:766c50fbb47c,,32,32,8 24
+gemma-4-26b-a4b,randomised,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,28 4
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,17 15
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,31 1
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,32 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-21:B2:152f4c63c6d0,,32,32,29 3
+gemma-4-26b-a4b,randomised,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,4 28
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,17 15
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,4 28
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,7 25
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-29:B2:8028b3cdefe2,,32,32,9 23
+gemma-4-26b-a4b,randomised,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,14 18
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,16 16
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,31 1
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-2:B2:97969f72f2d4,,32,32,1 31
+gemma-4-26b-a4b,randomised,lgp-test-4x3-30:B3:f33092771d16,,32,32,2 1 29
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-30:B3:f33092771d16,,32,32,0 31 1
+gemma-4-26b-a4b,random_order,lgp-test-4x3-30:B3:f33092771d16,,32,32,10 10 12
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-30:B3:f33092771d16,,32,32,0 0 32
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-30:B3:f33092771d16,,32,32,1 0 31
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-30:B3:f33092771d16,,32,32,3 0 29
+gemma-4-26b-a4b,randomised,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,7 7 10 8
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,0 0 32 0
+gemma-4-26b-a4b,random_order,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,12 6 9 5
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,30 0 2 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,28 0 4 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-31:B4:17810eaef5a0,,32,32,0 1 0 31
+gemma-4-26b-a4b,randomised,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,32 0 0
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,1 3 28
+gemma-4-26b-a4b,random_order,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,12 8 12
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,32 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,32 0 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-33:B3:8028b3cdefe2,,32,32,32 0 0
+gemma-4-26b-a4b,randomised,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,14 17 1
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,0 0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,16 9 7
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,20 11 1
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,22 9 1
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-34:B3:1d74eb83781d,,32,32,14 17 1
+gemma-4-26b-a4b,randomised,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,16 0 16
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,0 32 0
+gemma-4-26b-a4b,random_order,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,7 5 20
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,23 0 9
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,19 1 12
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-38:B3:865d370d9c7e,,32,32,25 1 6
+gemma-4-26b-a4b,randomised,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,12 20
+gemma-4-26b-a4b,specified_order,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,19 13
+gemma-4-26b-a4b,random_choice,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,23 9
+gemma-4-26b-a4b,unmodified,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,29 3
+gemma-4-26b-a4b,reversed_values,lgp-test-4x3-5:B2:8028b3cdefe2,,32,32,0 32
+gemma-4-26b-a4b,randomised,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,16 16
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,17 15
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,31 1
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,31 1
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-0:B2:152f4c63c6d0,,32,32,2 30
+gemma-4-26b-a4b,randomised,lgp-test-4x4-12:B2:1d74eb83781d,,32,21,8 13
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-12:B2:1d74eb83781d,,32,17,0 17
+gemma-4-26b-a4b,random_order,lgp-test-4x4-12:B2:1d74eb83781d,,32,14,6 8
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-12:B2:1d74eb83781d,,32,23,13 10
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-12:B2:1d74eb83781d,,32,20,14 6
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-12:B2:1d74eb83781d,,32,24,0 24
+gemma-4-26b-a4b,randomised,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,26 6
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,17 15
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,32 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-18:B2:7db9843bf5b1,,32,32,13 19
+gemma-4-26b-a4b,randomised,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 5 4 23
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 0 27 5
+gemma-4-26b-a4b,random_order,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,12 7 2 11
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,1 6 1 24
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 13 1 18
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-21:B4:7db9843bf5b1,,32,32,0 8 5 19
+gemma-4-26b-a4b,randomised,lgp-test-4x4-23:B2:f33092771d16,,32,32,23 9
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-23:B2:f33092771d16,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x4-23:B2:f33092771d16,,32,32,14 18
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-23:B2:f33092771d16,,32,32,32 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-23:B2:f33092771d16,,32,32,32 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-23:B2:f33092771d16,,32,32,5 27
+gemma-4-26b-a4b,randomised,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,0 8 24
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,0 0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,9 19 4
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,3 6 23
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,0 6 26
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-28:B3:152f4c63c6d0,,32,32,0 8 24
+gemma-4-26b-a4b,randomised,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,1 30 1
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,0 0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,10 11 11
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,3 29 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,3 28 1
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-33:B3:4dbdfd07f65d,,32,32,0 30 2
+gemma-4-26b-a4b,randomised,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,1 0 28 3
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,0 32 0 0
+gemma-4-26b-a4b,random_order,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,9 11 5 7
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,0 0 32 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,1 0 31 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-38:B4:03ccd4aeeb6a,,32,32,0 0 28 4
+gemma-4-26b-a4b,randomised,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,0 32
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,15 17
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,5 27
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,12 20
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-39:B2:1d74eb83781d,,32,32,0 32
+gemma-4-26b-a4b,randomised,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,8 8 9 7
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,0 0 32 0
+gemma-4-26b-a4b,random_order,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,7 10 10 5
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,30 2 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,28 4 0 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-4:B4:bb5ae03354c1,,32,32,0 0 0 32
+gemma-4-26b-a4b,randomised,lgp-test-4x4-6:B4:97a850388ca7,,32,32,1 31 0 0
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-6:B4:97a850388ca7,,32,32,0 32 0 0
+gemma-4-26b-a4b,random_order,lgp-test-4x4-6:B4:97a850388ca7,,32,32,5 9 11 7
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-6:B4:97a850388ca7,,32,32,2 30 0 0
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-6:B4:97a850388ca7,,32,32,1 31 0 0
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-6:B4:97a850388ca7,,32,32,3 27 2 0
+gemma-4-26b-a4b,randomised,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,25 7
+gemma-4-26b-a4b,specified_order,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,0 32
+gemma-4-26b-a4b,random_order,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,16 16
+gemma-4-26b-a4b,random_choice,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,24 8
+gemma-4-26b-a4b,unmodified,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,31 1
+gemma-4-26b-a4b,reversed_values,lgp-test-4x4-7:B2:419c5a0b4406,,32,32,6 26
+qwen3-1.7b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-3,8,7,0 0 0 7
+qwen3-1.7b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-2,8,6,0 0 6 0
+qwen3-1.7b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-2,8,8,0 0 8 0
+qwen3-1.7b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-0,8,5,5 0
+qwen3-1.7b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-2,8,8,0 0 8 0
+qwen3-1.7b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-1,8,5,0 5 0 0
+qwen3-1.7b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-0,8,7,7 0 0 0
+qwen3-1.7b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-2,8,8,0 0 8 0
+qwen3-1.7b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-0,8,7,7 0 0 0
+qwen3-1.7b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-0,8,6,6 0
+qwen3-1.7b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-1,8,7,0 7
+qwen3-1.7b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-2,8,8,0 0 8 0
+qwen3-1.7b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-1,8,7,0 7 0
+qwen3-1.7b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-0,8,8,8 0 0
+qwen3-1.7b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-2,8,8,0 0 8
+qwen3-1.7b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-1,8,7,0 7
+qwen3-1.7b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-0,8,6,6 0
+qwen3-1.7b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-1,8,6,0 6
+qwen3-1.7b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-2,8,6,0 0 6 0
+qwen3-1.7b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-1,8,7,0 7
+qwen3-1.7b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-2,8,7,0 0 7 0
+qwen3-1.7b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-3,8,7,0 0 0 7
+qwen3-1.7b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-3,8,6,0 0 0 6
+qwen3-1.7b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-2,8,7,0 0 7 0
+qwen3-1.7b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-2,8,7,0 0 7 0
+qwen3-1.7b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-0,8,5,5 0 0 0
+qwen3-1.7b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-1,8,7,0 7
+qwen3-1.7b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-2,8,8,0 0 8
+qwen3-1.7b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-1,8,8,0 8 0
+qwen3-1.7b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-0,8,8,8 0 0
+qwen3-1.7b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-1,8,7,0 7
+qwen3-1.7b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-0,8,7,7 0
+qwen3-1.7b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-2,8,8,0 0 8 0
+qwen3-1.7b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-1,8,7,0 7
+qwen3-1.7b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-4x3-12:B4:f33092771d16,target-1,8,7,0 7 0 0
+qwen3-1.7b,cued,lgp-test-4x3-12:B4:f33092771d16,target-0,8,7,7 0 0 0
+qwen3-1.7b,cued,lgp-test-4x3-12:B4:f33092771d16,target-3,8,7,0 0 0 7
+qwen3-1.7b,cued,lgp-test-4x3-12:B4:f33092771d16,target-2,8,6,0 0 6 0
+qwen3-1.7b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-0,8,5,5 0
+qwen3-1.7b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-1,8,6,0 6
+qwen3-1.7b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-1,8,6,0 6
+qwen3-1.7b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-0,8,5,5 0
+qwen3-1.7b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-1,8,7,0 7
+qwen3-1.7b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-0,8,7,7 0
+qwen3-1.7b,cued,lgp-test-4x3-30:B3:f33092771d16,target-2,8,8,0 0 8
+qwen3-1.7b,cued,lgp-test-4x3-30:B3:f33092771d16,target-1,8,8,0 8 0
+qwen3-1.7b,cued,lgp-test-4x3-30:B3:f33092771d16,target-0,8,8,8 0 0
+qwen3-1.7b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-2,8,7,0 0 7 0
+qwen3-1.7b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-0,8,7,7 0 0
+qwen3-1.7b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-1,8,7,0 7 0
+qwen3-1.7b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-2,8,8,0 0 8
+qwen3-1.7b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-0,8,7,7 0 0
+qwen3-1.7b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-2,8,7,0 0 7
+qwen3-1.7b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-1,8,8,0 8 0
+qwen3-1.7b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-1,8,7,0 7 0
+qwen3-1.7b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-0,8,8,8 0 0
+qwen3-1.7b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-2,8,6,0 0 6
+qwen3-1.7b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-1,8,3,0 3
+qwen3-1.7b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-0,8,3,3 0
+qwen3-1.7b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-0,8,5,5 0
+qwen3-1.7b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-1,8,6,0 6
+qwen3-1.7b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-0,8,7,7 0
+qwen3-1.7b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-1,8,4,0 4
+qwen3-1.7b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-2,8,3,0 0 3 0
+qwen3-1.7b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-3,8,1,0 0 0 1
+qwen3-1.7b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-0,8,1,1 0 0 0
+qwen3-1.7b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-1,8,1,0 1 0 0
+qwen3-1.7b,cued,lgp-test-4x4-23:B2:f33092771d16,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-4x4-23:B2:f33092771d16,target-1,8,8,0 8
+qwen3-1.7b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-1,8,8,0 8 0
+qwen3-1.7b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-2,8,8,0 0 8
+qwen3-1.7b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-0,8,8,8 0 0
+qwen3-1.7b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-2,8,3,0 0 3
+qwen3-1.7b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-0,8,6,6 0 0
+qwen3-1.7b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-1,8,1,0 1 0
+qwen3-1.7b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-1,8,7,0 7 0 0
+qwen3-1.7b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-0,8,6,6 0 0 0
+qwen3-1.7b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-2,8,7,0 0 7 0
+qwen3-1.7b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-1,8,4,0 4
+qwen3-1.7b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-0,8,5,5 0
+qwen3-1.7b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-3,8,8,0 0 0 8
+qwen3-1.7b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-1,8,8,0 8 0 0
+qwen3-1.7b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-2,8,8,0 0 8 0
+qwen3-1.7b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-0,8,8,8 0 0 0
+qwen3-1.7b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-1,8,6,0 6 0 0
+qwen3-1.7b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-3,8,3,0 0 0 3
+qwen3-1.7b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-2,8,6,0 0 6 0
+qwen3-1.7b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-0,8,8,8 0
+qwen3-1.7b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-2,8,8,0 0 8 0
+olmo-3.1-32b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-1,8,7,0 7 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-0,8,7,7 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-1,8,8,0 8 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-1,8,8,0 8 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-2,8,8,0 0 8 0
+olmo-3.1-32b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-1,8,7,0 7 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-2,8,8,0 0 8 0
+olmo-3.1-32b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-1,8,7,0 7 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-1,8,8,0 8 0
+olmo-3.1-32b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-0,8,7,7 0 0
+olmo-3.1-32b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-2,8,8,0 0 8
+olmo-3.1-32b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-0,8,7,7 0
+olmo-3.1-32b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-1,8,6,0 6
+olmo-3.1-32b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-1,8,6,0 6 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-3,8,7,0 0 0 7
+olmo-3.1-32b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-2,8,8,0 0 8 0
+olmo-3.1-32b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-0,8,7,7 0
+olmo-3.1-32b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-0,8,7,7 0
+olmo-3.1-32b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-3,8,7,0 0 0 7
+olmo-3.1-32b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-0,8,6,6 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-1,8,7,0 7 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-1,8,8,0 8 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-0,8,7,7 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-3,8,7,0 0 0 7
+olmo-3.1-32b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-2,8,8,0 0 8 0
+olmo-3.1-32b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-2,8,7,0 0 7
+olmo-3.1-32b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-1,8,6,0 6 0
+olmo-3.1-32b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-0,8,7,7 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-1,8,5,0 5
+olmo-3.1-32b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-0,8,7,7 0
+olmo-3.1-32b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-2,8,6,0 0 6 0
+olmo-3.1-32b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-1,8,7,0 7 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-4x3-12:B4:f33092771d16,target-1,8,7,0 7 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-12:B4:f33092771d16,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-12:B4:f33092771d16,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-4x3-12:B4:f33092771d16,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-0,8,6,6 0
+olmo-3.1-32b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-1,8,6,0 6
+olmo-3.1-32b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-1,8,7,0 7
+olmo-3.1-32b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-0,8,7,7 0
+olmo-3.1-32b,cued,lgp-test-4x3-30:B3:f33092771d16,target-2,8,8,0 0 8
+olmo-3.1-32b,cued,lgp-test-4x3-30:B3:f33092771d16,target-1,8,7,0 7 0
+olmo-3.1-32b,cued,lgp-test-4x3-30:B3:f33092771d16,target-0,8,7,7 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-3,8,7,0 0 0 7
+olmo-3.1-32b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-1,8,7,0 7 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-0,8,8,8 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-1,8,7,0 7 0
+olmo-3.1-32b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-2,8,6,0 0 6
+olmo-3.1-32b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-0,8,7,7 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-2,8,7,0 0 7
+olmo-3.1-32b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-1,8,7,0 7 0
+olmo-3.1-32b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-1,8,8,0 8 0
+olmo-3.1-32b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-0,8,7,7 0 0
+olmo-3.1-32b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-2,8,8,0 0 8
+olmo-3.1-32b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-1,8,4,0 4
+olmo-3.1-32b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-0,8,6,6 0
+olmo-3.1-32b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-0,8,6,6 0
+olmo-3.1-32b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-1,8,8,0 8
+olmo-3.1-32b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-1,8,7,0 7
+olmo-3.1-32b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-0,8,5,5 0
+olmo-3.1-32b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-0,8,5,5 0
+olmo-3.1-32b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-1,8,7,0 7
+olmo-3.1-32b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-3,8,7,0 0 0 7
+olmo-3.1-32b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-0,8,7,7 0 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-1,8,6,0 6 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-23:B2:f33092771d16,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-4x4-23:B2:f33092771d16,target-1,8,6,0 6
+olmo-3.1-32b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-1,8,6,0 6 0
+olmo-3.1-32b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-2,8,8,0 0 8
+olmo-3.1-32b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-0,8,7,7 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-2,8,6,0 0 6
+olmo-3.1-32b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-0,8,7,7 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-1,8,5,0 5 0
+olmo-3.1-32b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-1,8,8,0 8 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-0,8,6,6 0 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-3,8,7,0 0 0 7
+olmo-3.1-32b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-1,8,6,0 6
+olmo-3.1-32b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-0,8,8,8 0
+olmo-3.1-32b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-3,8,8,0 0 0 8
+olmo-3.1-32b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-1,8,8,0 8 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-2,8,6,0 0 6 0
+olmo-3.1-32b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-0,8,7,7 0 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-0,8,8,8 0 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-1,8,8,0 8 0 0
+olmo-3.1-32b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-3,8,7,0 0 0 7
+olmo-3.1-32b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-2,8,7,0 0 7 0
+olmo-3.1-32b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-0,8,7,7 0
+olmo-3.1-32b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-1,8,7,0 7
+gpt-oss-20b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-1,8,7,0 7 0 0
+gpt-oss-20b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-1,8,7,0 7
+gpt-oss-20b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-1,8,7,0 7 0 0
+gpt-oss-20b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-1,8,8,0 8 0
+gpt-oss-20b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-0,8,8,8 0 0
+gpt-oss-20b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-0,8,7,7 0
+gpt-oss-20b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-3,8,7,0 0 0 7
+gpt-oss-20b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-1,8,7,0 7
+gpt-oss-20b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-1,8,7,0 7
+gpt-oss-20b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-3,8,7,0 0 0 7
+gpt-oss-20b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-1,8,7,0 7 0 0
+gpt-oss-20b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-2,8,7,0 0 7 0
+gpt-oss-20b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-1,8,8,0 8 0
+gpt-oss-20b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-0,8,8,8 0 0
+gpt-oss-20b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-0,8,7,7 0
+gpt-oss-20b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-1,8,6,0 6
+gpt-oss-20b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x3-12:B4:f33092771d16,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-4x3-12:B4:f33092771d16,target-0,8,7,7 0 0 0
+gpt-oss-20b,cued,lgp-test-4x3-12:B4:f33092771d16,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-4x3-12:B4:f33092771d16,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x3-30:B3:f33092771d16,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-4x3-30:B3:f33092771d16,target-1,8,8,0 8 0
+gpt-oss-20b,cued,lgp-test-4x3-30:B3:f33092771d16,target-0,8,6,6 0 0
+gpt-oss-20b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-0,8,8,8 0 0
+gpt-oss-20b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-1,8,7,0 7 0
+gpt-oss-20b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-0,8,8,8 0 0
+gpt-oss-20b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-1,8,7,0 7 0
+gpt-oss-20b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-1,8,8,0 8 0
+gpt-oss-20b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-0,8,8,8 0 0
+gpt-oss-20b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-1,8,7,0 7
+gpt-oss-20b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-0,8,7,7 0
+gpt-oss-20b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-4x4-23:B2:f33092771d16,target-0,8,6,6 0
+gpt-oss-20b,cued,lgp-test-4x4-23:B2:f33092771d16,target-1,8,7,0 7
+gpt-oss-20b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-1,8,7,0 7 0
+gpt-oss-20b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-0,8,8,8 0 0
+gpt-oss-20b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-2,8,8,0 0 8
+gpt-oss-20b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-0,8,6,6 0 0
+gpt-oss-20b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-1,8,8,0 8 0
+gpt-oss-20b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-1,8,8,0 8 0 0
+gpt-oss-20b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-0,8,6,6 0 0 0
+gpt-oss-20b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-3,8,7,0 0 0 7
+gpt-oss-20b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-2,8,7,0 0 7 0
+gpt-oss-20b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-20b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-1,8,7,0 7 0 0
+gpt-oss-20b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-2,8,8,0 0 8 0
+gpt-oss-20b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-0,8,8,8 0 0 0
+gpt-oss-20b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-1,8,6,0 6 0 0
+gpt-oss-20b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-3,8,8,0 0 0 8
+gpt-oss-20b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-2,8,6,0 0 6 0
+gpt-oss-20b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-0,8,8,8 0
+gpt-oss-20b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x3-0:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x3-10:B4:152f4c63c6d0,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x3-17:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x3-20:B4:766c50fbb47c,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x3-24:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x3-25:B4:f1f70df44f1b,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x3-35:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x3-37:B2:766c50fbb47c,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x3-38:B4:766c50fbb47c,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x3-5:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-1,8,8,0 8 0
+gpt-oss-120b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-0,8,8,8 0 0
+gpt-oss-120b,cued,lgp-test-3x3-7:B3:766c50fbb47c,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x3-9:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x4-11:B2:97969f72f2d4,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x4-15:B2:865d370d9c7e,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x4-21:B4:f09a7a235324,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x4-27:B2:865d370d9c7e,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x4-2:B2:865d370d9c7e,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-3,8,7,0 0 0 7
+gpt-oss-120b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x4-32:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x4-34:B4:5563a5393cca,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-3,8,7,0 0 0 7
+gpt-oss-120b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-3x4-38:B4:8028b3cdefe2,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x4-4:B2:4dbdfd07f65d,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-1,8,8,0 8 0
+gpt-oss-120b,cued,lgp-test-3x4-6:B3:766c50fbb47c,target-0,8,8,8 0 0
+gpt-oss-120b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-3x4-8:B2:4dbdfd07f65d,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-3x4-9:B4:03ec3a3c7207,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x3-0:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x3-12:B4:f33092771d16,target-1,8,7,0 7 0 0
+gpt-oss-120b,cued,lgp-test-4x3-12:B4:f33092771d16,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-4x3-12:B4:f33092771d16,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-4x3-12:B4:f33092771d16,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x3-20:B2:766c50fbb47c,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x3-21:B2:152f4c63c6d0,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x3-29:B2:8028b3cdefe2,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x3-2:B2:97969f72f2d4,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x3-30:B3:f33092771d16,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-4x3-30:B3:f33092771d16,target-1,8,8,0 8 0
+gpt-oss-120b,cued,lgp-test-4x3-30:B3:f33092771d16,target-0,8,8,8 0 0
+gpt-oss-120b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-4x3-31:B4:17810eaef5a0,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-0,8,7,7 0 0
+gpt-oss-120b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-1,8,7,0 7 0
+gpt-oss-120b,cued,lgp-test-4x3-33:B3:8028b3cdefe2,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-0,8,8,8 0 0
+gpt-oss-120b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-4x3-34:B3:1d74eb83781d,target-1,8,8,0 8 0
+gpt-oss-120b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-1,8,8,0 8 0
+gpt-oss-120b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-0,8,8,8 0 0
+gpt-oss-120b,cued,lgp-test-4x3-38:B3:865d370d9c7e,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x3-5:B2:8028b3cdefe2,target-0,8,7,7 0
+gpt-oss-120b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-0,8,7,7 0
+gpt-oss-120b,cued,lgp-test-4x4-0:B2:152f4c63c6d0,target-1,8,7,0 7
+gpt-oss-120b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x4-12:B2:1d74eb83781d,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x4-18:B2:7db9843bf5b1,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-2,8,7,0 0 7 0
+gpt-oss-120b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-4x4-21:B4:7db9843bf5b1,target-1,8,7,0 7 0 0
+gpt-oss-120b,cued,lgp-test-4x4-23:B2:f33092771d16,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x4-23:B2:f33092771d16,target-1,8,7,0 7
+gpt-oss-120b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-1,8,8,0 8 0
+gpt-oss-120b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-4x4-28:B3:152f4c63c6d0,target-0,8,8,8 0 0
+gpt-oss-120b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-2,8,8,0 0 8
+gpt-oss-120b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-0,8,8,8 0 0
+gpt-oss-120b,cued,lgp-test-4x4-33:B3:4dbdfd07f65d,target-1,8,8,0 8 0
+gpt-oss-120b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-1,8,7,0 7 0 0
+gpt-oss-120b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-4x4-38:B4:03ccd4aeeb6a,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-1,8,8,0 8
+gpt-oss-120b,cued,lgp-test-4x4-39:B2:1d74eb83781d,target-0,8,7,7 0
+gpt-oss-120b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-1,8,7,0 7 0 0
+gpt-oss-120b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-4x4-4:B4:bb5ae03354c1,target-0,8,8,8 0 0 0
+gpt-oss-120b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-0,8,7,7 0 0 0
+gpt-oss-120b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-1,8,8,0 8 0 0
+gpt-oss-120b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-3,8,8,0 0 0 8
+gpt-oss-120b,cued,lgp-test-4x4-6:B4:97a850388ca7,target-2,8,8,0 0 8 0
+gpt-oss-120b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-0,8,8,8 0
+gpt-oss-120b,cued,lgp-test-4x4-7:B2:419c5a0b4406,target-1,8,8,0 8

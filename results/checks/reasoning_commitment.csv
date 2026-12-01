@@ -1,0 +1,4 @@
+model,settled_4_solutions,settled_6_solutions,rise,low,high,first_trials,as_primary_procedure
+qwen3-1.7b,40,70,0.442708,0.320247,0.570378,24,13
+olmo-3.1-32b,50,70,0.17663,0.081522,0.282609,23,18
+gpt-oss-20b,80,80,0.111979,0.005208,0.223958,24,10

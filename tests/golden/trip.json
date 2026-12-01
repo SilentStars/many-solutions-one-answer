@@ -1,0 +1,99 @@
+{
+  "order": "problems as in the problem file, then cued itineraries, then draws; each prompt in UTF-8 and followed by a zero byte",
+  "main": {
+    "gpt-oss-20b": {
+      "unmodified": {
+        "prompts": 1536,
+        "sha256": "1e7b90731861f33d8aaf24603b4591351e00c8c2cfb75b8023b8afeaa9da120e"
+      },
+      "randomised": {
+        "prompts": 1536,
+        "sha256": "46f7264035c5e2187f9bbd8f1909c47499f26c98f6a350a39c5c2e8d81a9a822"
+      },
+      "specified_order": {
+        "prompts": 1536,
+        "sha256": "43a494d3ec373205decf07cae5881d60c0c5ffa950c77bbbca7b1a5771f25132"
+      },
+      "random_order": {
+        "prompts": 1536,
+        "sha256": "e7c035d9fb9c88faef2c6cb3fee1bc8c73b951984a78cdaf61a4a7dcd06fd15a"
+      },
+      "random_choice": {
+        "prompts": 1536,
+        "sha256": "09006baee6cbd5dd3bf9db6610674f3e2d13a5c0cb0a9fba71ca517beddadadc"
+      },
+      "source_pair_order": {
+        "prompts": 1536,
+        "sha256": "7735cb7ba46c64149240fc528b4baf8293450297052d91677091ddaf2dbff49b"
+      },
+      "cued": {
+        "prompts": 1200,
+        "sha256": "0ba2181cb631af1e886f13f145cf7093157d3aa67ff4ee0ec81ac43b411d23c9"
+      }
+    },
+    "gpt-oss-120b": {
+      "unmodified": {
+        "prompts": 1536,
+        "sha256": "1e7b90731861f33d8aaf24603b4591351e00c8c2cfb75b8023b8afeaa9da120e"
+      },
+      "randomised": {
+        "prompts": 1536,
+        "sha256": "1d8e48580ec4ec2d917dac4d760899b1a7b5bf51e3fce3d1a27ec356d2c0ae86"
+      },
+      "specified_order": {
+        "prompts": 1536,
+        "sha256": "43a494d3ec373205decf07cae5881d60c0c5ffa950c77bbbca7b1a5771f25132"
+      },
+      "random_order": {
+        "prompts": 1536,
+        "sha256": "97f2efba14b8c8f0726398efd35d5232eb8007e2cb62fd06c923f73fce9b29e8"
+      },
+      "random_choice": {
+        "prompts": 1536,
+        "sha256": "09006baee6cbd5dd3bf9db6610674f3e2d13a5c0cb0a9fba71ca517beddadadc"
+      },
+      "source_pair_order": {
+        "prompts": 1536,
+        "sha256": "7735cb7ba46c64149240fc528b4baf8293450297052d91677091ddaf2dbff49b"
+      },
+      "cued": {
+        "prompts": 1200,
+        "sha256": "0ba2181cb631af1e886f13f145cf7093157d3aa67ff4ee0ec81ac43b411d23c9"
+      }
+    },
+    "qwen3-30b-a3b": {
+      "unmodified": {
+        "prompts": 1536,
+        "sha256": "1e7b90731861f33d8aaf24603b4591351e00c8c2cfb75b8023b8afeaa9da120e"
+      },
+      "randomised": {
+        "prompts": 1536,
+        "sha256": "46f7264035c5e2187f9bbd8f1909c47499f26c98f6a350a39c5c2e8d81a9a822"
+      },
+      "specified_order": {
+        "prompts": 1536,
+        "sha256": "43a494d3ec373205decf07cae5881d60c0c5ffa950c77bbbca7b1a5771f25132"
+      },
+      "random_order": {
+        "prompts": 1536,
+        "sha256": "e7c035d9fb9c88faef2c6cb3fee1bc8c73b951984a78cdaf61a4a7dcd06fd15a"
+      },
+      "random_choice": {
+        "prompts": 1536,
+        "sha256": "09006baee6cbd5dd3bf9db6610674f3e2d13a5c0cb0a9fba71ca517beddadadc"
+      },
+      "source_pair_order": {
+        "prompts": 1536,
+        "sha256": "7735cb7ba46c64149240fc528b4baf8293450297052d91677091ddaf2dbff49b"
+      },
+      "cued": {
+        "prompts": 1200,
+        "sha256": "0ba2181cb631af1e886f13f145cf7093157d3aa67ff4ee0ec81ac43b411d23c9"
+      }
+    }
+  },
+  "pilot": {
+    "prompts": 128,
+    "sha256": "23d3df549398ab9aa06c69d628c31be31a1c1ade2610863038e01eaa5d2205f7"
+  }
+}

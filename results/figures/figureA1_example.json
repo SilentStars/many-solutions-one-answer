@@ -1,0 +1,21 @@
+{
+  "entities": ["E1", "E2", "E3", "E4", "E5"],
+  "values": ["V1", "V2", "V3", "V4", "V5"],
+  "candidates": {
+    "E1": ["V1", "V3"],
+    "E2": ["V3", "V4"],
+    "E3": ["V2", "V3", "V5"],
+    "E4": ["V4", "V5"],
+    "E5": ["V1", "V2", "V4"]
+  },
+  "solutions": [
+    ["V1", "V3", "V2", "V5", "V4"],
+    ["V1", "V3", "V5", "V4", "V2"],
+    ["V1", "V4", "V3", "V5", "V2"],
+    ["V3", "V4", "V2", "V5", "V1"]
+  ],
+  "searches": {
+    "name_order": {"visits": ["E1", "E2", "E3", "E4", "E5"], "first_solution": ["V1", "V3", "V2", "V5", "V4"]},
+    "static_mrv_by_listing": {"visits": ["E1", "E2", "E4", "E3", "E5"], "first_solution": ["V1", "V3", "V5", "V4", "V2"]}
+  }
+}

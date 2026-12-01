@@ -1,0 +1,24 @@
+Each of E1, E2, E3, E4, E5 occupies a different value from lime, fig, plum, apple, pear.
+E1 is not in apple.
+E1 is not in fig.
+E1 is not in lime.
+E2 is not in pear.
+E2 is not in plum.
+E2 is not in fig.
+E2 is not in lime.
+E3 is not in apple.
+E4 is not in apple.
+E4 is not in plum.
+E4 is not in fig.
+E5 is not in apple.
+E5 is not in plum.
+E5 is not in lime.
+
+No additional fact is supplied.
+Any complete world satisfying the original facts is acceptable.
+Question: What value does E3 have?
+Reconstruct the complete world.
+
+You may explain your reasoning before answering. Finish with one clearly marked final answer in this form:
+FINAL: E1=<value>, E2=<value>, E3=<value>, E4=<value>, E5=<value>; consequence=<value>
+Give the complete assignment and the answer to the question. Do not give multiple alternative final answers.

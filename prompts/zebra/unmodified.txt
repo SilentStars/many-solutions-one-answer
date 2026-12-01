@@ -1,0 +1,15 @@
+There are 3 houses, numbered 1 to 3 from left to right, as seen from across the street. Each house is occupied by a different person. Each house has a unique attribute for each of the following characteristics:
+ - Each person has a unique name: `Eric`, `Peter`, `Arnold`
+ - The people are of nationalities: `dane`, `brit`, `swede`
+ - People have unique favorite sports: `basketball`, `tennis`, `soccer`
+
+## Clues:
+1. Eric is in the second house.
+2. The Dane is somewhere to the right of Arnold.
+3. The British person is somewhere to the right of the person who loves tennis.
+4. The British person is not in the third house.
+
+Some clues have been removed, so more than one arrangement may satisfy every clue. Any arrangement that satisfies every clue is acceptable.
+
+Finish with one clearly marked final grid line in this form:
+FINAL: House 1: <Attribute>=<value>, …; House 2: …

@@ -1,0 +1,29 @@
+{
+  "order": "problems as in the problem file, then cued solutions, then draws; each prompt in UTF-8 and followed by a zero byte",
+  "conditions": {
+    "unmodified": {
+      "prompts": 2304,
+      "sha256": "849e7dbdf72f1b698d5a629e97b5e45354786c7999761f2c15d3a73049848011"
+    },
+    "randomised": {
+      "prompts": 2304,
+      "sha256": "3abdf0aa4c323b7e19d8adc692b472d5d220e8596571b2e5ea79dca7636f16fd"
+    },
+    "specified_order": {
+      "prompts": 2304,
+      "sha256": "09ebef62f92eefa8b14a8dbfdc8505a4490a3f57508f47378294775f0f15beb0"
+    },
+    "random_order": {
+      "prompts": 2304,
+      "sha256": "f0849eb2e6e716a8b5c804e2bb9bfd13baba820bed63a123084b3add4c714215"
+    },
+    "random_choice": {
+      "prompts": 2304,
+      "sha256": "d1753f034c9a3d5bc6ca49c5f33a8bbcb0f9a8fac5f1699fd1292eba3c939138"
+    },
+    "cued": {
+      "prompts": 2024,
+      "sha256": "04522e9884f9bb85a18e3efc6cd4c0f57fda68f02cfc2b97143ea7a2784f181c"
+    }
+  }
+}

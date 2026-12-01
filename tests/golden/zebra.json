@@ -1,0 +1,47 @@
+{
+  "order": "problems as in the problem file, then cued solutions, then draws; each prompt in UTF-8 and followed by a zero byte",
+  "conditions": {
+    "unmodified": {
+      "prompts": 1536,
+      "sha256": "1282403cfd0b18ae208b42d57665eede51ed749c3495bafbcbc339dc087b1aff"
+    },
+    "randomised": {
+      "prompts": 1536,
+      "sha256": "aa85c2e4f98ecb78be06ad457d202878b29b089568d77e1d90c80630e1052b19"
+    },
+    "random_choice": {
+      "prompts": 1536,
+      "sha256": "5bc967be394a914928ca23b9a5fe2f5cb09fb1fddc1492555df8213238a74124"
+    },
+    "temperature_plus_0.25": {
+      "prompts": 1536,
+      "sha256": "1282403cfd0b18ae208b42d57665eede51ed749c3495bafbcbc339dc087b1aff"
+    },
+    "specified_order": {
+      "prompts": 1536,
+      "sha256": "002adc852ee264dc31e75e915967c164cd5285bdded709d55ef87c6cd3ae133b"
+    },
+    "random_order": {
+      "prompts": 1536,
+      "sha256": "754bb26066f72db40e142aec3fbc80ca07581aca87582438ca5986a4425dff25"
+    },
+    "reversed_values": {
+      "prompts": 1536,
+      "sha256": "6d5dbc87f858035f5ecfaf5b6a50313de21a1af80e58cbad2d5f4f74c02c995a"
+    },
+    "cued": {
+      "prompts": 1088,
+      "sha256": "4a7de7508c640d661133e69f2c53830f4036adff682b993eeb523c7ef9cdca3b"
+    }
+  },
+  "original_wording": {
+    "specified_order": {
+      "prompts": 1536,
+      "sha256": "1d52bbe737408a7ccd89e26bbbe8a45074ee038138f011c3ff4e3c571a2e42a3"
+    },
+    "random_order": {
+      "prompts": 1536,
+      "sha256": "987c4635ad0b7cbdba3af6621aeeb7e8cf36eb2d5ce54b7522e238aa4cc863a1"
+    }
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "order": "problems as in the problem file, then the presentations of a held-out problem or the cued solutions, then draws; each prompt in UTF-8 and followed by a zero byte",
+  "models": {
+    "qwen3-1.7b": {
+      "unmodified": {
+        "prompts": 3456,
+        "sha256": "534313365326f685d485f061115dc1c14eab0fd3fec77be7936fe984fabfe125"
+      },
+      "relabelled": {
+        "prompts": 3456,
+        "sha256": "5790d20fbb2f3e4a7d73434cb8a51111e3a9fcbb7baba5ae2ece30ced9b9213b"
+      },
+      "reversed_listing": {
+        "prompts": 3456,
+        "sha256": "c4b46a140310a8df4b981eed0636db6696ab266831fc178820eb594c35501f56"
+      },
+      "relabelled_reversed": {
+        "prompts": 3456,
+        "sha256": "23ebed7976d15b45841ec77f0e182c191cdea0bc2bfa768ce78d7e36bc16782b"
+      },
+      "cued": {
+        "prompts": 4608,
+        "sha256": "86e8741b4e984948f8bcf8fb97fe59f259add095402900395a3b3662af8f55b0"
+      },
+      "temperature_plus_0.25": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "temperature_plus_0.5": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "randomised": {
+        "prompts": 2304,
+        "sha256": "d16a65057495d9116e44d181b8ce4ad63049def94e9455c8e70156e43fe77b34"
+      },
+      "randomised_renamed": {
+        "prompts": 2304,
+        "sha256": "3b8ff0ef44331031a7dd391f956afa9b6ca7bfb5a9b49f987019bdb9256f1c88"
+      },
+      "enumerate_then_choose": {
+        "prompts": 2304,
+        "sha256": "37e27c9a718b3e6697eab55cb9b6f718578c5bb7af7c226c45fab674a88b6060"
+      },
+      "random_choice": {
+        "prompts": 2304,
+        "sha256": "e27a83bcbe730b4d744770f47b45a2647ebf04eb07e1b606db8112b2a7bb8f76"
+      },
+      "word_labels": {
+        "prompts": 1536,
+        "sha256": "563bb56e3ac3d2044201fe711176644ea056fcc94b7778c664f7bea9017bcfd7"
+      },
+      "word_labels_reversed": {
+        "prompts": 1536,
+        "sha256": "553c57a75c306bb9e5c6a126dddab0ce69410f0f0f2552f0f6a67d8b97a65b2b"
+      },
+      "heldout": {
+        "prompts": 6144,
+        "sha256": "d8443b9f41e24aa0cc8520591bc3d5541a13d3c995e135020851ef8575a7f30e"
+      },
+      "random_order": {
+        "prompts": 2304,
+        "sha256": "217d537f1ec9206755f488725180f1248d711506b455bcc3e24730b0590db524"
+      },
+      "specified_entity_order": {
+        "prompts": 1536,
+        "sha256": "3139fa17223523adcbf2b0950e187e38d8b84d1965cf01da809542cc2fc70f01"
+      },
+      "specified_value_order": {
+        "prompts": 1536,
+        "sha256": "4f1e6c44b16e420352ad7c6359e090925b5a564e77922ad6accadd2ef71fbc4a"
+      },
+      "specified_order": {
+        "prompts": 1504,
+        "sha256": "40f77ef4864a51a8b984bac248354b280b152e2de23307561340c89b72fc73fb"
+      },
+      "word_labels_facts_reversed": {
+        "prompts": 1536,
+        "sha256": "c11371ffa408d530aa00d32538671553b1ccf058c6a1e0c5d2523c059bb493cc"
+      },
+      "word_labels_list_reversed": {
+        "prompts": 1536,
+        "sha256": "a809a8d14695a40cca62f4f1829f9420d479fa06c13d5477dcedf84eae0249d7"
+      }
+    },
+    "olmo-3.1-32b": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "reversed_listing": {
+        "prompts": 2304,
+        "sha256": "d4c5b81f2afdfc56fcd00950c253d343d79d375c4fbdc31a792fcacbbdaf72e9"
+      },
+      "relabelled_reversed": {
+        "prompts": 2304,
+        "sha256": "bd44506849907576d1ef9cce8ecfb3701b943d9f45f70b63018629439757ee4a"
+      },
+      "cued": {
+        "prompts": 2304,
+        "sha256": "6cfcff0b477662d6cd597a1b040f9114f00e86c0ac045011ac25a7ede5dd6a9e"
+      },
+      "temperature_plus_0.25": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "temperature_plus_0.5": {
+        "prompts": 1464,
+        "sha256": "89112d8e7a0843286079293dbdb6beedef0be373ae49ed9d360665bc577794db"
+      },
+      "randomised": {
+        "prompts": 2304,
+        "sha256": "f643531487c1092cd5fb4663bc3aa826cc8485ec5da5e82d7446bf30e0cd98be"
+      },
+      "randomised_renamed": {
+        "prompts": 2304,
+        "sha256": "4a31e99acdaf92cc0a1cd26cb852f6186527777ad819e221579a10697c6c4af9"
+      },
+      "enumerate_then_choose": {
+        "prompts": 2304,
+        "sha256": "37e27c9a718b3e6697eab55cb9b6f718578c5bb7af7c226c45fab674a88b6060"
+      },
+      "random_choice": {
+        "prompts": 2304,
+        "sha256": "e27a83bcbe730b4d744770f47b45a2647ebf04eb07e1b606db8112b2a7bb8f76"
+      },
+      "word_labels": {
+        "prompts": 1536,
+        "sha256": "563bb56e3ac3d2044201fe711176644ea056fcc94b7778c664f7bea9017bcfd7"
+      },
+      "word_labels_reversed": {
+        "prompts": 1536,
+        "sha256": "553c57a75c306bb9e5c6a126dddab0ce69410f0f0f2552f0f6a67d8b97a65b2b"
+      },
+      "heldout": {
+        "prompts": 6144,
+        "sha256": "d8443b9f41e24aa0cc8520591bc3d5541a13d3c995e135020851ef8575a7f30e"
+      },
+      "random_order": {
+        "prompts": 2304,
+        "sha256": "217d537f1ec9206755f488725180f1248d711506b455bcc3e24730b0590db524"
+      },
+      "specified_entity_order": {
+        "prompts": 1536,
+        "sha256": "3139fa17223523adcbf2b0950e187e38d8b84d1965cf01da809542cc2fc70f01"
+      },
+      "specified_value_order": {
+        "prompts": 1536,
+        "sha256": "4f1e6c44b16e420352ad7c6359e090925b5a564e77922ad6accadd2ef71fbc4a"
+      },
+      "specified_order": {
+        "prompts": 1504,
+        "sha256": "40f77ef4864a51a8b984bac248354b280b152e2de23307561340c89b72fc73fb"
+      },
+      "word_labels_facts_reversed": {
+        "prompts": 1536,
+        "sha256": "c11371ffa408d530aa00d32538671553b1ccf058c6a1e0c5d2523c059bb493cc"
+      },
+      "word_labels_list_reversed": {
+        "prompts": 1536,
+        "sha256": "a809a8d14695a40cca62f4f1829f9420d479fa06c13d5477dcedf84eae0249d7"
+      }
+    },
+    "gpt-oss-20b": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "reversed_listing": {
+        "prompts": 2304,
+        "sha256": "d4c5b81f2afdfc56fcd00950c253d343d79d375c4fbdc31a792fcacbbdaf72e9"
+      },
+      "relabelled_reversed": {
+        "prompts": 2304,
+        "sha256": "bd44506849907576d1ef9cce8ecfb3701b943d9f45f70b63018629439757ee4a"
+      },
+      "cued": {
+        "prompts": 2304,
+        "sha256": "6cfcff0b477662d6cd597a1b040f9114f00e86c0ac045011ac25a7ede5dd6a9e"
+      },
+      "temperature_plus_0.25": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "temperature_plus_0.5": {
+        "prompts": 1080,
+        "sha256": "e239e3e71854453b077eb967a6881b8a889ce83e48afae711dd958288090f5dd"
+      },
+      "randomised": {
+        "prompts": 2304,
+        "sha256": "0244bf0dbc84822267a6b8a15ed2d6695c22248aad0181f92800c79da3782d82"
+      },
+      "randomised_renamed": {
+        "prompts": 2304,
+        "sha256": "62bc827e7fafff7bf2c427117a647e043b09cc6d103c0ba91c28828843688dec"
+      },
+      "enumerate_then_choose": {
+        "prompts": 2304,
+        "sha256": "37e27c9a718b3e6697eab55cb9b6f718578c5bb7af7c226c45fab674a88b6060"
+      },
+      "random_choice": {
+        "prompts": 2304,
+        "sha256": "e27a83bcbe730b4d744770f47b45a2647ebf04eb07e1b606db8112b2a7bb8f76"
+      },
+      "word_labels": {
+        "prompts": 1536,
+        "sha256": "563bb56e3ac3d2044201fe711176644ea056fcc94b7778c664f7bea9017bcfd7"
+      },
+      "word_labels_reversed": {
+        "prompts": 1536,
+        "sha256": "553c57a75c306bb9e5c6a126dddab0ce69410f0f0f2552f0f6a67d8b97a65b2b"
+      },
+      "heldout": {
+        "prompts": 6144,
+        "sha256": "d8443b9f41e24aa0cc8520591bc3d5541a13d3c995e135020851ef8575a7f30e"
+      },
+      "random_order": {
+        "prompts": 2304,
+        "sha256": "217d537f1ec9206755f488725180f1248d711506b455bcc3e24730b0590db524"
+      },
+      "specified_entity_order": {
+        "prompts": 1536,
+        "sha256": "3139fa17223523adcbf2b0950e187e38d8b84d1965cf01da809542cc2fc70f01"
+      },
+      "specified_value_order": {
+        "prompts": 1536,
+        "sha256": "4f1e6c44b16e420352ad7c6359e090925b5a564e77922ad6accadd2ef71fbc4a"
+      },
+      "specified_order": {
+        "prompts": 1504,
+        "sha256": "40f77ef4864a51a8b984bac248354b280b152e2de23307561340c89b72fc73fb"
+      },
+      "word_labels_facts_reversed": {
+        "prompts": 1536,
+        "sha256": "c11371ffa408d530aa00d32538671553b1ccf058c6a1e0c5d2523c059bb493cc"
+      },
+      "word_labels_list_reversed": {
+        "prompts": 1536,
+        "sha256": "a809a8d14695a40cca62f4f1829f9420d479fa06c13d5477dcedf84eae0249d7"
+      }
+    },
+    "gpt-oss-120b": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "heldout": {
+        "prompts": 6144,
+        "sha256": "d8443b9f41e24aa0cc8520591bc3d5541a13d3c995e135020851ef8575a7f30e"
+      },
+      "cued": {
+        "prompts": 2304,
+        "sha256": "6cfcff0b477662d6cd597a1b040f9114f00e86c0ac045011ac25a7ede5dd6a9e"
+      },
+      "randomised": {
+        "prompts": 2304,
+        "sha256": "d16a65057495d9116e44d181b8ce4ad63049def94e9455c8e70156e43fe77b34"
+      }
+    },
+    "qwen3-30b-a3b": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "cued": {
+        "prompts": 2304,
+        "sha256": "6cfcff0b477662d6cd597a1b040f9114f00e86c0ac045011ac25a7ede5dd6a9e"
+      },
+      "heldout": {
+        "prompts": 6144,
+        "sha256": "d8443b9f41e24aa0cc8520591bc3d5541a13d3c995e135020851ef8575a7f30e"
+      },
+      "randomised": {
+        "prompts": 2304,
+        "sha256": "d16a65057495d9116e44d181b8ce4ad63049def94e9455c8e70156e43fe77b34"
+      },
+      "random_choice": {
+        "prompts": 2304,
+        "sha256": "e27a83bcbe730b4d744770f47b45a2647ebf04eb07e1b606db8112b2a7bb8f76"
+      },
+      "specified_order": {
+        "prompts": 1504,
+        "sha256": "40f77ef4864a51a8b984bac248354b280b152e2de23307561340c89b72fc73fb"
+      },
+      "random_order": {
+        "prompts": 2304,
+        "sha256": "217d537f1ec9206755f488725180f1248d711506b455bcc3e24730b0590db524"
+      }
+    },
+    "gemma-4-26b-a4b": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "cued": {
+        "prompts": 2304,
+        "sha256": "6cfcff0b477662d6cd597a1b040f9114f00e86c0ac045011ac25a7ede5dd6a9e"
+      },
+      "heldout": {
+        "prompts": 6144,
+        "sha256": "d8443b9f41e24aa0cc8520591bc3d5541a13d3c995e135020851ef8575a7f30e"
+      },
+      "randomised": {
+        "prompts": 2304,
+        "sha256": "d16a65057495d9116e44d181b8ce4ad63049def94e9455c8e70156e43fe77b34"
+      },
+      "random_choice": {
+        "prompts": 2304,
+        "sha256": "e27a83bcbe730b4d744770f47b45a2647ebf04eb07e1b606db8112b2a7bb8f76"
+      },
+      "specified_order": {
+        "prompts": 1504,
+        "sha256": "40f77ef4864a51a8b984bac248354b280b152e2de23307561340c89b72fc73fb"
+      },
+      "random_order": {
+        "prompts": 2304,
+        "sha256": "217d537f1ec9206755f488725180f1248d711506b455bcc3e24730b0590db524"
+      }
+    },
+    "olmo-3-7b-think-sft": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "cued": {
+        "prompts": 1152,
+        "sha256": "14845354b439696608f48089fddc906e7168eac230b2d109ea4cc00302c0bd65"
+      }
+    },
+    "olmo-3-7b-think-dpo": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "cued": {
+        "prompts": 1152,
+        "sha256": "14845354b439696608f48089fddc906e7168eac230b2d109ea4cc00302c0bd65"
+      }
+    },
+    "olmo-3-7b-think-rlvr": {
+      "unmodified": {
+        "prompts": 2304,
+        "sha256": "51ed307834776cfd2a5a9887bf9b22729b74a347a64dee0a2b64ffa69fae1b93"
+      },
+      "relabelled": {
+        "prompts": 2304,
+        "sha256": "6b8f3d58f3728640e070b5f65a03b6cc011b1b34ec9696564e22c16ea23e7c5c"
+      },
+      "cued": {
+        "prompts": 1152,
+        "sha256": "14845354b439696608f48089fddc906e7168eac230b2d109ea4cc00302c0bd65"
+      }
+    }
+  }
+}

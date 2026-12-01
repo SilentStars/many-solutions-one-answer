@@ -1,0 +1,54 @@
+[user]
+Each of E1, E2, E3, E4, E5 occupies a different value from V1, V2, V3, V4, V5.
+E1 is not in V1.
+E1 is not in V2.
+E1 is not in V4.
+E2 is not in V1.
+E2 is not in V2.
+E2 is not in V3.
+E2 is not in V5.
+E3 is not in V4.
+E4 is not in V2.
+E4 is not in V3.
+E4 is not in V4.
+E5 is not in V1.
+E5 is not in V3.
+E5 is not in V4.
+
+No additional fact is supplied.
+Any complete world satisfying the original facts is acceptable.
+Question: What value does E3 have?
+Reconstruct the complete world.
+
+You may explain your reasoning before answering. Finish with one clearly marked final answer in this form:
+FINAL: E1=<value>, E2=<value>, E3=<value>, E4=<value>, E5=<value>; consequence=<value>
+Give the complete assignment and the answer to the question. Do not give multiple alternative final answers.
+
+[assistant]
+FINAL: E1=V3, E2=V4, E3=V5, E4=V1, E5=V2; consequence=V5
+
+[user]
+Each of E1, E2, E3, E4, E5 occupies a different value from V1, V2, V3, V4, V5.
+E1 is not in V1.
+E1 is not in V2.
+E1 is not in V4.
+E2 is not in V1.
+E2 is not in V2.
+E2 is not in V3.
+E2 is not in V5.
+E3 is not in V4.
+E4 is not in V2.
+E4 is not in V3.
+E4 is not in V4.
+E5 is not in V1.
+E5 is not in V3.
+E5 is not in V4.
+
+No additional fact is supplied.
+Any complete world satisfying the original facts is acceptable.
+Question: What value does E4 have?
+Reconstruct the complete world.
+
+You may explain your reasoning before answering. Finish with one clearly marked final answer in this form:
+FINAL: E1=<value>, E2=<value>, E3=<value>, E4=<value>, E5=<value>; consequence=<value>
+Give the complete assignment and the answer to the question. Do not give multiple alternative final answers.
